@@ -1,0 +1,29 @@
+{
+  "id": "lyria4-009",
+  "slug": "indie-folk-pine-ridge-morning",
+  "title": "Pine Ridge Morning Indie Folk",
+  "category": "indie-folk-acoustic",
+  "category_label": "Indie, Folk & Acoustic",
+  "language": "English",
+  "genre": "Indie Folk / Acoustic",
+  "bpm": 92,
+  "action": "generate",
+  "section_tags": [
+    "[Verse 1]",
+    "[Chorus]",
+    "[Verse 2]",
+    "[Bridge]",
+    "[Outro]"
+  ],
+  "prompt": "Warm Pacific Northwest indie folk, fingerpicked steel-string acoustic guitar, subtle banjo texture, brushed snare, warm male-female vocal harmony duet, organic room ambience, golden morning mountain mist",
+  "lyrics": "[Verse 1]\nCoffee steam rises over cedar planks\nCold river fog climbing up the banks\nBoots by the doorway, maps on the floor\nSunlight knocking on the cabin door\n[Chorus]\nMeet me where the pine ridge opens wide\nLeave the city noise on the other side\nEvery mile we walk feels light and true\nMorning tastes like evergreen and you\n[Verse 2]\nGravel road bending through the amber trees\nWildflower wind catching in our sleeves\n[Bridge]\nNo signal bars, just a steady sky\nWatch the hawks circle slow and high\n[Outro]\nPine ridge morning, stay a little while",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Pine Ridge Morning",
+    "bpm": 92,
+    "prompt": "Warm Pacific Northwest indie folk, fingerpicked steel-string acoustic guitar, subtle banjo texture, brushed snare, warm male-female vocal harmony duet, organic room ambience, golden morning mountain mist",
+    "lyrics": "[Verse 1]\nCoffee steam rises over cedar planks\nCold river fog climbing up the banks\nBoots by the doorway, maps on the floor\nSunlight knocking on the cabin door\n[Chorus]\nMeet me where the pine ridge opens wide\nLeave the city noise on the other side\nEvery mile we walk feels light and true\nMorning tastes like evergreen and you\n[Verse 2]\nGravel road bending through the amber trees\nWildflower wind catching in our sleeves\n[Bridge]\nNo signal bars, just a steady sky\nWatch the hawks circle slow and high\n[Outro]\nPine ridge morning, stay a little while"
+  },
+  "notes": "Specifying 'organic room ambience' and 'male-female vocal harmony duet' avoids over-processed pop sheen."
+}

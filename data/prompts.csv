@@ -1,0 +1,274 @@
+id,slug,title,category,category_label,language,genre,bpm,action,section_tags,prompt,lyrics,api_payload_json,notes
+lyria4-001,mandopop-orange-coast-summer,Orange Coast Summer Mandopop,pop-mandopop,Pop & Mandopop,Chinese (Mandarin),Mandopop / Summer Pop,106,generate,[Verse 1] [Pre-Chorus] [Chorus] [Bridge] [Outro],"Mandopop summer pop, bright female lead vocal with airy harmonies, crisp acoustic guitar strum, warm Rhodes electric piano, light tropical rimshot percussion, clean melodic bassline, sunlit coastal mix","[Verse 1]
+冰镇橘子汽水冒着细碎的泡
+海风把白衬衫吹成帆船的角
+沿着海岸线骑车穿过傍晚的光
+你的笑声比潮汐更先靠岸
+[Pre-Chorus]
+云层染上淡淡的桃红
+耳机分你一半循环的梦
+[Chorus]
+就在橘子海岸停住夏天
+把心跳写进浪花的节拍里面
+不用追问明天风往哪边
+此刻阳光正好落在你眉间
+[Bridge]
+远处灯塔慢慢亮起微光
+沙砾还留着白天的滚烫
+[Outro]
+海浪退去又回来
+这个盛夏不会散场","{""model"":""lyria-4"",""action"":""generate"",""title"":""Orange Coast Summer"",""bpm"":106,""prompt"":""Mandopop summer pop, bright female lead vocal with airy harmonies, crisp acoustic guitar strum, warm Rhodes electric piano, light tropical rimshot percussion, clean melodic bassline, sunlit coastal mix"",""lyrics"":""[Verse 1]\n冰镇橘子汽水冒着细碎的泡\n海风把白衬衫吹成帆船的角\n沿着海岸线骑车穿过傍晚的光\n你的笑声比潮汐更先靠岸\n[Pre-Chorus]\n云层染上淡淡的桃红\n耳机分你一半循环的梦\n[Chorus]\n就在橘子海岸停住夏天\n把心跳写进浪花的节拍里面\n不用追问明天风往哪边\n此刻阳光正好落在你眉间\n[Bridge]\n远处灯塔慢慢亮起微光\n沙砾还留着白天的滚烫\n[Outro]\n海浪退去又回来\n这个盛夏不会散场""}",Lyria 4 automatically paces the full 2-minute arrangement around your Mandarin section tags; omit duration on lyria-4 generate.
+lyria4-002,mandopop-late-night-alley-ballad,Late-Night Alley Mandopop Ballad,pop-mandopop,Pop & Mandopop,Chinese (Mandarin),Mandopop Ballad,76,generate,[Verse 1] [Chorus] [Verse 2] [Bridge] [Final Chorus],"Intimate Mandopop ballad, warm breathy female vocal, felt upright piano, fingerpicked acoustic guitar, subtle cello counter-melody entering on the second chorus, late-night urban melancholy","[Verse 1]
+晚风顺着旧巷慢慢吹凉
+便利店的灯把影子拉得很长
+那句没说完的话藏在衣领
+路过橱窗才发现雨已经停
+[Chorus]
+如果时间能倒回那个夜晚
+我会把伞再往你那边倾一点
+就算城市总催着人往前走
+也想留一段歌陪你到天亮
+[Bridge]
+人来人往的站台换了季节
+只有那段旋律还留在耳边
+[Final Chorus]
+等清晨第一班车穿过街角
+我们各自走向温柔的破晓","{""model"":""lyria-4"",""action"":""generate"",""title"":""Late-Night Alley"",""bpm"":76,""prompt"":""Intimate Mandopop ballad, warm breathy female vocal, felt upright piano, fingerpicked acoustic guitar, subtle cello counter-melody entering on the second chorus, late-night urban melancholy"",""lyrics"":""[Verse 1]\n晚风顺着旧巷慢慢吹凉\n便利店的灯把影子拉得很长\n那句没说完的话藏在衣领\n路过橱窗才发现雨已经停\n[Chorus]\n如果时间能倒回那个夜晚\n我会把伞再往你那边倾一点\n就算城市总催着人往前走\n也想留一段歌陪你到天亮\n[Bridge]\n人来人往的站台换了季节\n只有那段旋律还留在耳边\n[Final Chorus]\n等清晨第一班车穿过街角\n我们各自走向温柔的破晓""}",Great baseline track to pair later with action=cover for Japanese or Spanish lyric translation on the same melody.
+lyria4-003,chart-synth-pop-midnight-rooftop,Midnight Rooftop Synth-Pop Anthem,pop-mandopop,Pop & Mandopop,English,Modern Synth-Pop,118,generate,[Verse 1] [Pre-Chorus] [Chorus] [Bridge] [Chorus],"Modern chart synth-pop anthem, punchy analog Juno pads, tight sidechained sub bass, crisp snare claps, shimmering arpeggio synth, charismatic soaring female lead vocal with wide chorus backing stacks","[Verse 1]
+Skyline blinking in amber and chrome
+Keys in my pocket, a mile from home
+Static fades out when the bassline hits
+Turning the concrete into velvet lights
+[Pre-Chorus]
+Count down three, let the elevator rise
+Whole downtown glowing under midnight skies
+[Chorus]
+Meet me on the rooftop after twelve
+Every neon heartbeat ringing like a bell
+Hands up to the radio, don't look down
+We own the night above this sleeping town
+[Bridge]
+Drop the drums, let the synth hold breath
+One spark left in the silhouette
+[Chorus]
+Meet me on the rooftop after twelve
+We own the night above this sleeping town","{""model"":""lyria-4"",""action"":""generate"",""title"":""Midnight Rooftop"",""bpm"":118,""prompt"":""Modern chart synth-pop anthem, punchy analog Juno pads, tight sidechained sub bass, crisp snare claps, shimmering arpeggio synth, charismatic soaring female lead vocal with wide chorus backing stacks"",""lyrics"":""[Verse 1]\nSkyline blinking in amber and chrome\nKeys in my pocket, a mile from home\nStatic fades out when the bassline hits\nTurning the concrete into velvet lights\n[Pre-Chorus]\nCount down three, let the elevator rise\nWhole downtown glowing under midnight skies\n[Chorus]\nMeet me on the rooftop after twelve\nEvery neon heartbeat ringing like a bell\nHands up to the radio, don't look down\nWe own the night above this sleeping town\n[Bridge]\nDrop the drums, let the synth hold breath\nOne spark left in the silhouette\n[Chorus]\nMeet me on the rooftop after twelve\nWe own the night above this sleeping town""}","Clear [Bridge] arrangement cue ('Drop the drums, let the synth hold breath') produces a clean dynamic lift before the final chorus."
+lyria4-004,latin-pop-sunset-malecon,Sunset Malecón Latin Pop,pop-mandopop,Pop & Mandopop,Spanish,Latin Pop / Acoustic Reggaeton,98,generate,[Verse 1] [Pre-Chorus] [Chorus] [Bridge] [Outro],"Sunlit Latin pop with nylon-string Spanish guitar riffs, warm dembow percussion, smooth male tenor vocal with sunlit harmonies, brass stabs on the chorus, crisp summer coastal energy","[Verse 1]
+Cae el sol dorado sobre el malecón
+Tu risa en la brisa cambia la estación
+Bailan las palmeras con el mar azul
+Todo el horizonte brilla como tú
+[Pre-Chorus]
+Sube el ritmo suave, quédate aquí
+Que la noche entera empieza por ti
+[Chorus]
+Baila conmigo bajo el cielo en fuego
+Sin mirar relojes, sin decir hasta luego
+Suena la guitarra frente al mar abierto
+Contigo este verano se volvió eterno
+[Bridge]
+Palmas en el aire, arena en los pies
+Cantamos este coro una y otra vez
+[Outro]
+Bajo el cielo en fuego, quédate hasta el amanecer","{""model"":""lyria-4"",""action"":""generate"",""title"":""Sunset Malecon"",""bpm"":98,""prompt"":""Sunlit Latin pop with nylon-string Spanish guitar riffs, warm dembow percussion, smooth male tenor vocal with sunlit harmonies, brass stabs on the chorus, crisp summer coastal energy"",""lyrics"":""[Verse 1]\nCae el sol dorado sobre el malecón\nTu risa en la brisa cambia la estación\nBailan las palmeras con el mar azul\nTodo el horizonte brilla como tú\n[Pre-Chorus]\nSube el ritmo suave, quédate aquí\nQue la noche entera empieza por ti\n[Chorus]\nBaila conmigo bajo el cielo en fuego\nSin mirar relojes, sin decir hasta luego\nSuena la guitarra frente al mar abierto\nContigo este verano se volvió eterno\n[Bridge]\nPalmas en el aire, arena en los pies\nCantamos este coro una y otra vez\n[Outro]\nBajo el cielo en fuego, quédate hasta el amanecer""}",Native Spanish lyric phrasing locks closely onto the 98 BPM nylon-guitar dembow pocket.
+lyria4-005,tokyo-1984-city-pop-highway,Tokyo 1984 Bayshore City Pop,jpop-kpop-citypop,"J-Pop, K-Pop & City Pop",Japanese,1980s Japanese City Pop,114,generate,[Intro] [Verse 1] [Chorus] [Sax Solo] [Chorus],"Authentic 1980s Japanese City Pop, slap electric bass, glassy DX7 electric piano, tight funk rhythm guitar, warm brass hits, silky smooth female Japanese vocal, analog tape sheen, nostalgic Tokyo bayshore drive","[Verse 1]
+湾岸線のライトが流れていく
+カセットテープのB面が回る夜
+窓を開ければ潮風の匂い
+遠いネオンが海に溶けていく
+[Chorus]
+真夜中のハイウェイ 君とドライブ
+きらめく街を追い越して
+止まらないリズム 甘い予感
+朝までこのまま踊らせて
+[Sax Solo]
+[Chorus]
+真夜中のハイウェイ 君とドライブ
+きらめく街を追い越して","{""model"":""lyria-4"",""action"":""generate"",""title"":""Bayshore 1984"",""bpm"":114,""prompt"":""Authentic 1980s Japanese City Pop, slap electric bass, glassy DX7 electric piano, tight funk rhythm guitar, warm brass hits, silky smooth female Japanese vocal, analog tape sheen, nostalgic Tokyo bayshore drive"",""lyrics"":""[Verse 1]\n湾岸線のライトが流れていく\nカセットテープのB面が回る夜\n窓を開ければ潮風の匂い\n遠いネオンが海に溶けていく\n[Chorus]\n真夜中のハイウェイ 君とドライブ\nきらめく街を追い越して\n止まらないリズム 甘い予感\n朝までこのまま踊らせて\n[Sax Solo]\n[Chorus]\n真夜中のハイウェイ 君とドライブ\nきらめく街を追い越して""}",Including an explicit [Sax Solo] tag reliably triggers an instrumental break between choruses.
+lyria4-006,jpop-anime-opening-starlight-rail,Starlight Rail J-Pop Anime Opening,jpop-kpop-citypop,"J-Pop, K-Pop & City Pop",Japanese,J-Pop / Anime Rock OP,168,generate,[Verse 1] [Pre-Chorus] [Chorus] [Guitar Break] [Final Chorus],"High-energy J-Pop anime opening theme, bright driving distorted guitars, rapid double-time pop-rock drums, sparkling piano runs, uplifting string stabs, energetic youthful female Japanese vocal, triumphant chorus modulation","[Verse 1]
+駆け出した朝のホームで
+見上げた空はまだ青すぎて
+胸の奥で鳴るベルの音
+知らない明日へ飛び乗るよ
+[Pre-Chorus]
+迷いさえ風に預けて
+今すぐドアを開け放つ
+[Chorus]
+星屑のレールを駆け抜けて
+光る未来へ手を伸ばそう
+何度転んでも立ち上がれる
+僕らの物語はここから始まる
+[Guitar Break]
+[Final Chorus]
+星屑のレールを駆け抜けて
+昨日を超えたその先へ","{""model"":""lyria-4"",""action"":""generate"",""title"":""Starlight Rail"",""bpm"":168,""prompt"":""High-energy J-Pop anime opening theme, bright driving distorted guitars, rapid double-time pop-rock drums, sparkling piano runs, uplifting string stabs, energetic youthful female Japanese vocal, triumphant chorus modulation"",""lyrics"":""[Verse 1]\n駆け出した朝のホームで\n見上げた空はまだ青すぎて\n胸の奥で鳴るベルの音\n知らない明日へ飛び乗るよ\n[Pre-Chorus]\n迷いさえ風に預けて\n今すぐドアを開け放つ\n[Chorus]\n星屑のレールを駆け抜けて\n光る未来へ手を伸ばそう\n何度転んでも立ち上がれる\n僕らの物語はここから始まる\n[Guitar Break]\n[Final Chorus]\n星屑のレールを駆け抜けて\n昨日を超えたその先へ""}",Fast 168 BPM paired with short syllabic Japanese lines matches classic 90-second TV-size anime opening pacing.
+lyria4-007,kpop-hyper-gloss-neon-pulse,Neon Pulse K-Pop Electro-Pop,jpop-kpop-citypop,"J-Pop, K-Pop & City Pop",Korean / English,K-Pop / UK Garage Pop,132,generate,[Verse 1] [Pre-Chorus] [Chorus] [Post-Chorus] [Bridge],"Sleek modern K-Pop with crisp UK garage two-step drums, bouncy sub bass, glossy plucked synths, layered bright female group vocals switching smoothly between Korean and English hooks, clean polished pop mix","[Verse 1]
+새벽 두 시 거울 속 반짝이는 빛
+심장 소리 맞춰서 step into the beat
+어제보다 선명해진 나의 silhouette
+망설이지 말고 지금 turn it up
+[Pre-Chorus]
+숨을 고르고 눈을 맞춘 순간
+온 세상이 우리 쪽으로 기울어
+[Chorus]
+Feel that neon pulse running through the night
+빛을 따라 달려가 higher than the sky
+멈추지 마 지금 이 리듬 속에서
+We light up the city, shining so bright
+[Post-Chorus]
+Da-da-da, neon pulse, never slow it down
+[Bridge]
+잠시 멈춘 시간 속에 속삭여
+Ready for the drop, here we go again","{""model"":""lyria-4"",""action"":""generate"",""title"":""Neon Pulse"",""bpm"":132,""prompt"":""Sleek modern K-Pop with crisp UK garage two-step drums, bouncy sub bass, glossy plucked synths, layered bright female group vocals switching smoothly between Korean and English hooks, clean polished pop mix"",""lyrics"":""[Verse 1]\n새벽 두 시 거울 속 반짝이는 빛\n심장 소리 맞춰서 step into the beat\n어제보다 선명해진 나의 silhouette\n망설이지 말고 지금 turn it up\n[Pre-Chorus]\n숨을 고르고 눈을 맞춘 순간\n온 세상이 우리 쪽으로 기울어\n[Chorus]\nFeel that neon pulse running through the night\n빛을 따라 달려가 higher than the sky\n멈추지 마 지금 이 리듬 속에서\nWe light up the city, shining so bright\n[Post-Chorus]\nDa-da-da, neon pulse, never slow it down\n[Bridge]\n잠시 멈춘 시간 속에 속삭여\nReady for the drop, here we go again""}",Code-switching Korean verses with English chorus hooks works naturally on Lyria 4 without accent drift.
+lyria4-008,shibuya-kei-cafe-bossa-pop,Shibuya-Kei Sunday Cafe Bossa Pop,jpop-kpop-citypop,"J-Pop, K-Pop & City Pop",Japanese,Shibuya-Kei / Bossa Pop,122,generate,[Verse 1] [Chorus] [Flute Break] [Chorus],"Playful Shibuya-kei lounge pop, acoustic bossa nova guitar chords, brushed snare drums, upright bass walking line, playful jazz flute counter-melody, light whispery Japanese female vocal, sunny Sunday cafe vibe","[Verse 1]
+日曜日のカフェテラス 甘いカプチーノ
+ページをめくるたびに 揺れる木漏れ日
+レコードから流れる 古いボサノヴァ
+少しだけ背伸びして 街を眺めてる
+[Chorus]
+ラララ 軽やかなステップで
+お気に入りの靴を鳴らそう
+何気ない午後がほら 映画みたいになる
+[Flute Break]
+[Chorus]
+ラララ 軽やかなステップで
+風と一緒に歌い出そう","{""model"":""lyria-4"",""action"":""generate"",""title"":""Sunday Cafe Bossa"",""bpm"":122,""prompt"":""Playful Shibuya-kei lounge pop, acoustic bossa nova guitar chords, brushed snare drums, upright bass walking line, playful jazz flute counter-melody, light whispery Japanese female vocal, sunny Sunday cafe vibe"",""lyrics"":""[Verse 1]\n日曜日のカフェテラス 甘いカプチーノ\nページをめくるたびに 揺れる木漏れ日\nレコードから流れる 古いボサノヴァ\n少しだけ背伸びして 街を眺めてる\n[Chorus]\nラララ 軽やかなステップで\nお気に入りの靴を鳴らそう\n何気ない午後がほら 映画みたいになる\n[Flute Break]\n[Chorus]\nラララ 軽やかなステップで\n風と一緒に歌い出そう""}","Ideal for lifestyle vlogs, coffee-shop backgrounds, and upbeat commercial brand reels."
+lyria4-009,indie-folk-pine-ridge-morning,Pine Ridge Morning Indie Folk,indie-folk-acoustic,"Indie, Folk & Acoustic",English,Indie Folk / Acoustic,92,generate,[Verse 1] [Chorus] [Verse 2] [Bridge] [Outro],"Warm Pacific Northwest indie folk, fingerpicked steel-string acoustic guitar, subtle banjo texture, brushed snare, warm male-female vocal harmony duet, organic room ambience, golden morning mountain mist","[Verse 1]
+Coffee steam rises over cedar planks
+Cold river fog climbing up the banks
+Boots by the doorway, maps on the floor
+Sunlight knocking on the cabin door
+[Chorus]
+Meet me where the pine ridge opens wide
+Leave the city noise on the other side
+Every mile we walk feels light and true
+Morning tastes like evergreen and you
+[Verse 2]
+Gravel road bending through the amber trees
+Wildflower wind catching in our sleeves
+[Bridge]
+No signal bars, just a steady sky
+Watch the hawks circle slow and high
+[Outro]
+Pine ridge morning, stay a little while","{""model"":""lyria-4"",""action"":""generate"",""title"":""Pine Ridge Morning"",""bpm"":92,""prompt"":""Warm Pacific Northwest indie folk, fingerpicked steel-string acoustic guitar, subtle banjo texture, brushed snare, warm male-female vocal harmony duet, organic room ambience, golden morning mountain mist"",""lyrics"":""[Verse 1]\nCoffee steam rises over cedar planks\nCold river fog climbing up the banks\nBoots by the doorway, maps on the floor\nSunlight knocking on the cabin door\n[Chorus]\nMeet me where the pine ridge opens wide\nLeave the city noise on the other side\nEvery mile we walk feels light and true\nMorning tastes like evergreen and you\n[Verse 2]\nGravel road bending through the amber trees\nWildflower wind catching in our sleeves\n[Bridge]\nNo signal bars, just a steady sky\nWatch the hawks circle slow and high\n[Outro]\nPine ridge morning, stay a little while""}",Specifying 'organic room ambience' and 'male-female vocal harmony duet' avoids over-processed pop sheen.
+lyria4-010,french-chanson-rain-on-seine,Pluie sur la Seine French Chanson,indie-folk-acoustic,"Indie, Folk & Acoustic",French,Modern French Chanson,86,generate,[Verse 1] [Chorus] [Accordion Interlude] [Chorus],"Modern Parisian acoustic chanson, intimate breathy French female vocal, nylon guitar waltz picking, gentle accordion sustain, warm double bass, soft brushed snare, rainy evening boulevard atmosphere","[Verse 1]
+Les lampadaires dansent sur les pavés mouillés
+Un café chaud brûle au bout de nos doigts
+Paris respire sous un ciel argenté
+Et chaque goutte écrit ton prénom tout bas
+[Chorus]
+Reste encore un peu sous la pluie sur la Seine
+Le temps s'endort quand nos mains se souviennent
+Rien n'est plus doux que ce soir sans demain
+Un air d'accordéon au creux du chemin
+[Accordion Interlude]
+[Chorus]
+Reste encore un peu sous la pluie sur la Seine
+Paris s'illumine au rythme de nos pas","{""model"":""lyria-4"",""action"":""generate"",""title"":""Pluie sur la Seine"",""bpm"":86,""prompt"":""Modern Parisian acoustic chanson, intimate breathy French female vocal, nylon guitar waltz picking, gentle accordion sustain, warm double bass, soft brushed snare, rainy evening boulevard atmosphere"",""lyrics"":""[Verse 1]\nLes lampadaires dansent sur les pavés mouillés\nUn café chaud brûle au bout de nos doigts\nParis respire sous un ciel argenté\nEt chaque goutte écrit ton prénom tout bas\n[Chorus]\nReste encore un peu sous la pluie sur la Seine\nLe temps s'endort quand nos mains se souviennent\nRien n'est plus doux que ce soir sans demain\nUn air d'accordéon au creux du chemin\n[Accordion Interlude]\n[Chorus]\nReste encore un peu sous la pluie sur la Seine\nParis s'illumine au rythme de nos pas""}",Clean French pronunciation and acoustic balance; works great as a source track for style remixing.
+lyria4-011,nordic-felt-piano-instrumental,Nordic Winter Felt Piano (Instrumental),indie-folk-acoustic,"Indie, Folk & Acoustic",Instrumental,Neo-Classical / Minimalist Piano,70,generate,[Instrumental],"Instrumental only, no vocals. Intimate Nordic neo-classical solo felt upright piano with close hammer and pedal mechanics, joined gradually by a warm muted string quartet, contemplative snowfall stillness, wide cinematic reverb",,"{""model"":""lyria-4"",""action"":""generate"",""title"":""Nordic Winter Felt Piano"",""bpm"":70,""prompt"":""Instrumental only, no vocals. Intimate Nordic neo-classical solo felt upright piano with close hammer and pedal mechanics, joined gradually by a warm muted string quartet, contemplative snowfall stillness, wide cinematic reverb""}","Writing 'Instrumental only, no vocals' inside prompt (without lyrics) produces pure instrumental tracks on Lyria 4."
+lyria4-012,neo-soul-velvet-2am-rnb,Velvet 2 AM Neo-Soul R&B,rnb-soul-lofi,"R&B, Soul & Lo-Fi",English,Neo-Soul / Alternative R&B,82,generate,[Verse 1] [Chorus] [Verse 2] [Bridge] [Outro],"Lush late-night Neo-Soul and R&B, laid-back Dilla-inspired swung drums, warm Rhodes jazz 9th chords, deep round fingerstyle electric bass, silky falsetto male vocal with dreamy layered background harmonies","[Verse 1]
+Amber vinyl spinning slow across the wooden floor
+Raindrops drawing silver lines against the balcony door
+You pour the chamomile and hum a quiet chord
+Everything we rushed all week doesn't matter anymore
+[Chorus]
+Stay in this velvet 2 AM glow
+Nowhere to hurry, nowhere to go
+Let the bassline carry every unspoken word
+Softest melody the midnight ever heard
+[Bridge]
+Dim the lamp, let the Rhodes ring out
+No static left, no room for doubt
+[Outro]
+Velvet 2 AM, breathe it in slow","{""model"":""lyria-4"",""action"":""generate"",""title"":""Velvet 2 AM"",""bpm"":82,""prompt"":""Lush late-night Neo-Soul and R&B, laid-back Dilla-inspired swung drums, warm Rhodes jazz 9th chords, deep round fingerstyle electric bass, silky falsetto male vocal with dreamy layered background harmonies"",""lyrics"":""[Verse 1]\nAmber vinyl spinning slow across the wooden floor\nRaindrops drawing silver lines against the balcony door\nYou pour the chamomile and hum a quiet chord\nEverything we rushed all week doesn't matter anymore\n[Chorus]\nStay in this velvet 2 AM glow\nNowhere to hurry, nowhere to go\nLet the bassline carry every unspoken word\nSoftest melody the midnight ever heard\n[Bridge]\nDim the lamp, let the Rhodes ring out\nNo static left, no room for doubt\n[Outro]\nVelvet 2 AM, breathe it in slow""}",Calling out 'jazz 9th chords' and 'laid-back swung drums' strongly shapes Lyria 4's harmonic vocabulary.
+lyria4-013,lofi-jazzhop-rainy-study-instrumental,Rainy Bookshop Lo-Fi Jazzhop (Instrumental),rnb-soul-lofi,"R&B, Soul & Lo-Fi",Instrumental,Lo-Fi Hip-Hop / Jazzhop,78,generate,[Instrumental],"Instrumental lo-fi jazzhop beat, no vocals, dusty vinyl crackle, mellow Rhodes electric piano seventh chords, muted jazz trumpet phrases, boom-bap dusty snare, warm sub bass, cozy rainy Tokyo bookshop study vibe",,"{""model"":""lyria-4"",""action"":""generate"",""title"":""Rainy Bookshop Lo-Fi"",""bpm"":78,""prompt"":""Instrumental lo-fi jazzhop beat, no vocals, dusty vinyl crackle, mellow Rhodes electric piano seventh chords, muted jazz trumpet phrases, boom-bap dusty snare, warm sub bass, cozy rainy Tokyo bookshop study vibe""}","Zero-vocal lo-fi beat ready for podcasts, coding streams, or chaining with action=extend for longer loops."
+lyria4-014,korean-rnb-seoul-dawn-drive,Seoul Dawn Drive Korean R&B,rnb-soul-lofi,"R&B, Soul & Lo-Fi",Korean,Korean R&B / Slow Jam,88,generate,[Verse 1] [Pre-Chorus] [Chorus] [Outro],"Smooth Korean R&B slow jam, moody electric guitar reverb chords, crisp trap-influenced hi-hats, warm analog synth bass, soulful airy Korean male vocal with delicate falsetto ad-libs, Han River dawn mood","[Verse 1]
+강변북로 위로 번지는 옅은 푸른빛
+라디오 볼륨을 낮추고 너를 떠올려
+식어가는 커피 향기 남은 조수석
+아직 끝나지 않은 어제의 대화들
+[Pre-Chorus]
+창문을 조금 열면 차가운 새벽 공기
+조용히 네 이름을 불러봐
+[Chorus]
+서울의 새벽을 함께 달려줘
+불빛이 사라질 때까지 곁에 있어줘
+말없이 이어지는 우리만의 멜로디
+이 밤이 천천히 흘러가도록
+[Outro]
+강물 위로 스며드는 새벽빛처럼","{""model"":""lyria-4"",""action"":""generate"",""title"":""Seoul Dawn Drive"",""bpm"":88,""prompt"":""Smooth Korean R&B slow jam, moody electric guitar reverb chords, crisp trap-influenced hi-hats, warm analog synth bass, soulful airy Korean male vocal with delicate falsetto ad-libs, Han River dawn mood"",""lyrics"":""[Verse 1]\n강변북로 위로 번지는 옅은 푸른빛\n라디오 볼륨을 낮추고 너를 떠올려\n식어가는 커피 향기 남은 조수석\n아직 끝나지 않은 어제의 대화들\n[Pre-Chorus]\n창문을 조금 열면 차가운 새벽 공기\n조용히 네 이름을 불러봐\n[Chorus]\n서울의 새벽을 함께 달려줘\n불빛이 사라질 때까지 곁에 있어줘\n말없이 이어지는 우리만의 멜로디\n이 밤이 천천히 흘러가도록\n[Outro]\n강물 위로 스며드는 새벽빛처럼""}",Demonstrates clean Korean vocal phrasing over minimalist R&B space.
+lyria4-015,vintage-motown-soul-brass,Golden Street Motown Soul,rnb-soul-lofi,"R&B, Soul & Lo-Fi",English,Vintage 1960s Soul / Motown,116,generate,[Verse 1] [Chorus] [Horn Break] [Chorus],"Authentic 1960s Motown soul band, tambourine and tight live pocket drums, melodic flatwound electric bass, punchy horn section stabs, warm Hammond organ, powerhouse female soul vocal with call-and-response backing choir","[Verse 1]
+Walking down Golden Street with the sun on my face
+Every step keeping time with the band in this place
+Neighbors waving from the porch while the brass starts to blow
+Got a joy in my pocket that I gotta let show
+[Chorus]
+Oh, keep the music rolling all day long
+Lift your hands up high and sing along
+When the horns come in and the bassline climbs
+Every heavy cloud leaves the sky behind
+[Horn Break]
+[Chorus]
+Oh, keep the music rolling all day long
+Lift your hands up high and sing along","{""model"":""lyria-4"",""action"":""generate"",""title"":""Golden Street Soul"",""bpm"":116,""prompt"":""Authentic 1960s Motown soul band, tambourine and tight live pocket drums, melodic flatwound electric bass, punchy horn section stabs, warm Hammond organ, powerhouse female soul vocal with call-and-response backing choir"",""lyrics"":""[Verse 1]\nWalking down Golden Street with the sun on my face\nEvery step keeping time with the band in this place\nNeighbors waving from the porch while the brass starts to blow\nGot a joy in my pocket that I gotta let show\n[Chorus]\nOh, keep the music rolling all day long\nLift your hands up high and sing along\nWhen the horns come in and the bassline climbs\nEvery heavy cloud leaves the sky behind\n[Horn Break]\n[Chorus]\nOh, keep the music rolling all day long\nLift your hands up high and sing along""}",Flatwound bass + Hammond organ + tambourine produces convincing vintage analog cohesion.
+lyria4-016,outrun-synthwave-neon-overpass,Neon Overpass Outrun Synthwave,electronic-synthwave-club,"Electronic, Synthwave & Club",English,1980s Outrun Synthwave,115,generate,[Intro] [Verse 1] [Chorus] [Synth Solo] [Outro],"Retro 1980s Outrun synthwave, gated reverb LinnDrum snare, rolling 16th-note analog sawtooth bassline, lush Prophet-5 brass pads, soaring nostalgic male vocal with chorus effect, neon highway night aesthetics","[Verse 1]
+Dashboard glowing magenta at eighty-five
+Rain on the windshield keeping the night alive
+Exit signs blur into streaks of electric blue
+Chasing the horizon back to you
+[Chorus]
+Drive across the neon overpass tonight
+Headlights cutting through the violet light
+Analog heartbeat never fades away
+We outrun the dawn until another day
+[Synth Solo]
+[Outro]
+Neon overpass, fading into magenta skies","{""model"":""lyria-4"",""action"":""generate"",""title"":""Neon Overpass"",""bpm"":115,""prompt"":""Retro 1980s Outrun synthwave, gated reverb LinnDrum snare, rolling 16th-note analog sawtooth bassline, lush Prophet-5 brass pads, soaring nostalgic male vocal with chorus effect, neon highway night aesthetics"",""lyrics"":""[Verse 1]\nDashboard glowing magenta at eighty-five\nRain on the windshield keeping the night alive\nExit signs blur into streaks of electric blue\nChasing the horizon back to you\n[Chorus]\nDrive across the neon overpass tonight\nHeadlights cutting through the violet light\nAnalog heartbeat never fades away\nWe outrun the dawn until another day\n[Synth Solo]\n[Outro]\nNeon overpass, fading into magenta skies""}",Pair with Lyria 4 WAV download for clean video-editing sync in launch teasers or gaming edits.
+lyria4-017,melodic-deep-house-balearic-sunset,Balearic Sunset Melodic Deep House,electronic-synthwave-club,"Electronic, Synthwave & Club",English,Melodic Deep House,124,generate,[Verse 1] [Build] [Drop / Chorus] [Breakdown] [Final Drop],"Warm Balearic melodic deep house, four-on-the-floor punchy kick, hypnotic marimba pluck arpeggio, warm analog sub bass, airy ethereal female vocal chops and toplines, sunset beach club atmosphere, clean club master","[Verse 1]
+Golden salt air drifting over the terrace
+Shadows stretching slow across the water
+[Build]
+Hold the moment, feel the pulse begin to climb
+[Drop / Chorus]
+Stay in the sunset light, let the rhythm breathe
+Floating on the tide with the bass underneath
+[Breakdown]
+Just the warm chords and the ocean sky
+[Final Drop]
+Stay in the sunset light, let the rhythm breathe","{""model"":""lyria-4"",""action"":""generate"",""title"":""Balearic Sunset"",""bpm"":124,""prompt"":""Warm Balearic melodic deep house, four-on-the-floor punchy kick, hypnotic marimba pluck arpeggio, warm analog sub bass, airy ethereal female vocal chops and toplines, sunset beach club atmosphere, clean club master"",""lyrics"":""[Verse 1]\nGolden salt air drifting over the terrace\nShadows stretching slow across the water\n[Build]\nHold the moment, feel the pulse begin to climb\n[Drop / Chorus]\nStay in the sunset light, let the rhythm breathe\nFloating on the tide with the bass underneath\n[Breakdown]\nJust the warm chords and the ocean sky\n[Final Drop]\nStay in the sunset light, let the rhythm breathe""}","Explicit [Build], [Drop / Chorus], and [Breakdown] markers give clean club-style phrasing."
+lyria4-018,cyberpunk-dark-electro-instrumental,Sector Nine Cyberpunk Electro (Instrumental),electronic-synthwave-club,"Electronic, Synthwave & Club",Instrumental,Cyberpunk / Industrial Midtempo,102,generate,[Instrumental],"Instrumental cyberpunk dark electro, no vocals, heavy distorted Reese bass, stomping industrial midtempo drums, metallic percussion hits, ominous modular synth arpeggios, gritty futuristic sci-fi trailer energy",,"{""model"":""lyria-4"",""action"":""generate"",""title"":""Sector Nine"",""bpm"":102,""prompt"":""Instrumental cyberpunk dark electro, no vocals, heavy distorted Reese bass, stomping industrial midtempo drums, metallic percussion hits, ominous modular synth arpeggios, gritty futuristic sci-fi trailer energy""}","Built for sci-fi trailers, product launch demos, and action reels where no vocals should compete with voiceover."
+lyria4-019,orchestral-boss-theme-citadel-instrumental,Citadel of Embers Boss Theme (Instrumental),rock-cinematic-ost,"Rock, Cinematic & Game OST",Instrumental,Epic Orchestral / Game OST,144,generate,[Instrumental],"Instrumental epic fantasy RPG boss battle soundtrack, no solo lyrics, thunderous taiko and orchestral timpani, urgent ostinato cello and violin strings, heroic French horns, dramatic wordless Latin-style choir swells, wide concert hall acoustics",,"{""model"":""lyria-4"",""action"":""generate"",""title"":""Citadel of Embers"",""bpm"":144,""prompt"":""Instrumental epic fantasy RPG boss battle soundtrack, no solo lyrics, thunderous taiko and orchestral timpani, urgent ostinato cello and violin strings, heroic French horns, dramatic wordless Latin-style choir swells, wide concert hall acoustics""}",Wordless choir swells keep cinematic grandeur without introducing distracting spoken lyrics.
+lyria4-020,guofeng-guzheng-rock-crimson-blade,Crimson Blade Guofeng Guzheng Rock,rock-cinematic-ost,"Rock, Cinematic & Game OST",Chinese (Mandarin),Guofeng Rock / Wuxia Metal,148,generate,[Intro] [Verse 1] [Chorus] [Guzheng & Guitar Duel] [Final Chorus],"Epic Chinese Guofeng rock anthem, rapid virtuosic guzheng and pipa plucks fused with crunchy modern electric guitar riffs, thunderous Chinese war drums, soaring dizi bamboo flute, powerful dramatic male Mandarin rock vocal","[Verse 1]
+风卷残云立于孤峰之巅
+长剑出鞘映照满天赤焰
+江湖万里何曾畏惧风雪
+一声长啸震碎沉沉长夜
+[Chorus]
+破浪乘风 燃尽千山霜雪
+少年热血 敢与天地争锋
+鼓声如雷 唤醒沉睡长空
+一曲肝胆 照亮万里苍穹
+[Guzheng & Guitar Duel]
+[Final Chorus]
+破浪乘风 燃尽千山霜雪
+剑指星河 不负此生峥嵘","{""model"":""lyria-4"",""action"":""generate"",""title"":""Crimson Blade"",""bpm"":148,""prompt"":""Epic Chinese Guofeng rock anthem, rapid virtuosic guzheng and pipa plucks fused with crunchy modern electric guitar riffs, thunderous Chinese war drums, soaring dizi bamboo flute, powerful dramatic male Mandarin rock vocal"",""lyrics"":""[Verse 1]\n风卷残云立于孤峰之巅\n长剑出鞘映照满天赤焰\n江湖万里何曾畏惧风雪\n一声长啸震碎沉沉长夜\n[Chorus]\n破浪乘风 燃尽千山霜雪\n少年热血 敢与天地争锋\n鼓声如雷 唤醒沉睡长空\n一曲肝胆 照亮万里苍穹\n[Guzheng & Guitar Duel]\n[Final Chorus]\n破浪乘风 燃尽千山霜雪\n剑指星河 不负此生峥嵘""}","Combining traditional Chinese instruments (guzheng, pipa, dizi, war drums) with rock guitars delivers dramatic game-trailer impact."
+lyria4-021,shoegaze-dream-pop-haze,Violet Static 90s Shoegaze,rock-cinematic-ost,"Rock, Cinematic & Game OST",English,90s Shoegaze / Dream Pop,128,generate,[Verse 1] [Chorus] [Wall of Sound Bridge] [Outro],"1990s British shoegaze and dream pop, lush wall of reverse-reverb fuzzy Jazzmaster guitars, driving steady live drums, melodic fuzz bass, ethereal half-buried dreamy female vocal floating inside the guitar haze","[Verse 1]
+Feedback blooming like lavender smoke
+Train windows blurring every word you spoke
+Static humming softly through the afternoon
+Spinning silver circles underneath the moon
+[Chorus]
+Fall into the violet static haze
+Lose the sharp edges of ordinary days
+Louder than the thunder, softer than the rain
+Let the wall of guitars wash away the gray
+[Wall of Sound Bridge]
+[Outro]
+Floating in the haze, fading into white noise","{""model"":""lyria-4"",""action"":""generate"",""title"":""Violet Static"",""bpm"":128,""prompt"":""1990s British shoegaze and dream pop, lush wall of reverse-reverb fuzzy Jazzmaster guitars, driving steady live drums, melodic fuzz bass, ethereal half-buried dreamy female vocal floating inside the guitar haze"",""lyrics"":""[Verse 1]\nFeedback blooming like lavender smoke\nTrain windows blurring every word you spoke\nStatic humming softly through the afternoon\nSpinning silver circles underneath the moon\n[Chorus]\nFall into the violet static haze\nLose the sharp edges of ordinary days\nLouder than the thunder, softer than the rain\nLet the wall of guitars wash away the gray\n[Wall of Sound Bridge]\n[Outro]\nFloating in the haze, fading into white noise""}",Using 'half-buried dreamy female vocal' and 'reverse-reverb Jazzmaster guitars' hits authentic shoegaze mix depth.
+lyria4-022,cover-translate-to-spanish-same-melody,Cover: Translate Song Lyrics into Spanish (Same Melody),cover-translate,Multilingual Cover & Style Remix,Spanish (Translated),Lyria 4 Exclusive Cover,,cover,[Cover Action],"Translate the lyrics into Spanish while keeping the same melody, tempo, and warm intimate vocal delivery",,"{""model"":""lyria-4"",""action"":""cover"",""source_task_id"":""REPLACE_WITH_YOUR_LYRIA4_TASK_ID"",""prompt"":""Translate the lyrics into Spanish while keeping the same melody, tempo, and warm intimate vocal delivery"",""strength"":0.5}",Lyria 4 exclusive ($0.08/call). The response's tracks[0].lyrics contains the newly sung Spanish lyrics; experiment with strength (0-1).
+lyria4-023,cover-translate-to-japanese-city-pop,Cover: Translate to Japanese + City Pop Remake,cover-translate,Multilingual Cover & Style Remix,Japanese (Translated),City Pop Cover,,cover,[Cover Action],"Translate the lyrics into natural Japanese and remake the arrangement as 1980s Tokyo City Pop with slap bass, DX7 electric piano, and crisp funk guitar while keeping the core hook melody",,"{""model"":""lyria-4"",""action"":""cover"",""source_task_id"":""REPLACE_WITH_YOUR_LYRIA4_TASK_ID"",""prompt"":""Translate the lyrics into natural Japanese and remake the arrangement as 1980s Tokyo City Pop with slap bass, DX7 electric piano, and crisp funk guitar while keeping the core hook melody"",""strength"":0.6}",Combines cross-language localization and genre transformation in a single $0.08 Lyria 4 cover call.
+lyria4-024,cover-ballad-to-late-night-rnb,Cover: Acoustic Ballad → Late-Night R&B Remix,cover-translate,Multilingual Cover & Style Remix,Same as Source,R&B Style Cover,,cover,[Cover Action],"Change this track to smooth late-night R&B with warm Rhodes chords, deep sub bass, swung hi-hats, and soulful layered vocal harmonies",,"{""model"":""lyria-4"",""action"":""cover"",""source_task_id"":""REPLACE_WITH_YOUR_LYRIA4_TASK_ID"",""prompt"":""Change this track to smooth late-night R&B with warm Rhodes chords, deep sub bass, swung hi-hats, and soulful layered vocal harmonies"",""strength"":0.5}",Ideal for A/B testing multiple genre versions of a winning melody without rewriting lyrics.
+lyria4-025,cover-folk-to-80s-synthwave,Cover: Indie Folk → 80s Analog Synthwave,cover-translate,Multilingual Cover & Style Remix,Same as Source,Synthwave Cover,,cover,[Cover Action],"Reimagine this song as 1980s analog synthwave with gated reverb drums, pulsing sawtooth bass, shimmering Juno pads, and nostalgic arena synth leads while preserving the vocal melody",,"{""model"":""lyria-4"",""action"":""cover"",""source_task_id"":""REPLACE_WITH_YOUR_LYRIA4_TASK_ID"",""prompt"":""Reimagine this song as 1980s analog synthwave with gated reverb drums, pulsing sawtooth bass, shimmering Juno pads, and nostalgic arena synth leads while preserving the vocal melody"",""strength"":0.65}",Source task must be a succeeded lyria-4 song or lyria-4 upload.
+lyria4-026,workflow-extend-piano-break-final-chorus,Workflow: Extend Song from 60s with Piano Break & Final Chorus,studio-workflows,"Extend, Replace, Upload & Lyrics Workflows",Same as Source,Extend Action ($0.08),,extend,[Extend from 60s],"Drop into an intimate solo piano break for 8 bars, build with swelling strings, then launch into the final chorus one step higher with soaring backing harmonies and a clean fade-out",,"{""model"":""lyria-4"",""action"":""extend"",""source_task_id"":""REPLACE_WITH_YOUR_LYRIA4_TASK_ID"",""continue_at"":60,""duration"":45,""prompt"":""Drop into an intimate solo piano break for 8 bars, build with swelling strings, then launch into the final chorus one step higher with soaring backing harmonies and a clean fade-out""}",action=extend returns the song up to continue_at followed by the newly generated continuation (duration adds up to 164s).
+lyria4-027,workflow-replace-section-acoustic-stripback,Workflow: Replace Seconds 10–20 with Solo Acoustic Guitar,studio-workflows,"Extend, Replace, Upload & Lyrics Workflows",Same as Source,Replace Section Action ($0.08),,replace_section,[Replace 10s–20s],Strip out drums and synths in this window; keep only intimate fingerpicked acoustic guitar and close breathy lead vocal,,"{""model"":""lyria-4"",""action"":""replace_section"",""source_task_id"":""REPLACE_WITH_YOUR_LYRIA4_TASK_ID"",""section_start"":10,""section_end"":20,""prompt"":""Strip out drums and synths in this window; keep only intimate fingerpicked acoustic guitar and close breathy lead vocal""}","section_end must be strictly greater than section_start; returns the full song with only [10s, 20s] rewritten."
+lyria4-028,workflow-upload-instrumental-add-vocals,Workflow: Upload Your Own Instrumental ($0.01) + Add Vocals ($0.08),studio-workflows,"Extend, Replace, Upload & Lyrics Workflows",English / Any,Upload + Extend Pipeline ($0.09 total),,upload+extend,[Step 1: upload] [Step 2: extend],Add a warm expressive female vocal over the whole uploaded instrumental with subtle harmonies lifting on the chorus,,"{""step_1_upload"":{""model"":""lyria-4"",""action"":""upload"",""audio_url"":""https://example.com/my-instrumental.mp3""},""step_2_extend"":{""model"":""lyria-4"",""action"":""extend"",""source_task_id"":""TASK_ID_FROM_STEP_1_UPLOAD"",""continue_at"":0,""prompt"":""Add a warm expressive female vocal over the whole uploaded instrumental with subtle harmonies lifting on the chorus""}}",Lyria 4 exclusive. Upload instrumentals only (vocals in an uploaded file are not supported yet). Step 1 costs $0.01 and returns a track id; Step 2 costs $0.08.

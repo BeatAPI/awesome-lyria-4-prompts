@@ -1,0 +1,29 @@
+{
+  "id": "lyria4-006",
+  "slug": "jpop-anime-opening-starlight-rail",
+  "title": "Starlight Rail J-Pop Anime Opening",
+  "category": "jpop-kpop-citypop",
+  "category_label": "J-Pop, K-Pop & City Pop",
+  "language": "Japanese",
+  "genre": "J-Pop / Anime Rock OP",
+  "bpm": 168,
+  "action": "generate",
+  "section_tags": [
+    "[Verse 1]",
+    "[Pre-Chorus]",
+    "[Chorus]",
+    "[Guitar Break]",
+    "[Final Chorus]"
+  ],
+  "prompt": "High-energy J-Pop anime opening theme, bright driving distorted guitars, rapid double-time pop-rock drums, sparkling piano runs, uplifting string stabs, energetic youthful female Japanese vocal, triumphant chorus modulation",
+  "lyrics": "[Verse 1]\n駆け出した朝のホームで\n見上げた空はまだ青すぎて\n胸の奥で鳴るベルの音\n知らない明日へ飛び乗るよ\n[Pre-Chorus]\n迷いさえ風に預けて\n今すぐドアを開け放つ\n[Chorus]\n星屑のレールを駆け抜けて\n光る未来へ手を伸ばそう\n何度転んでも立ち上がれる\n僕らの物語はここから始まる\n[Guitar Break]\n[Final Chorus]\n星屑のレールを駆け抜けて\n昨日を超えたその先へ",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Starlight Rail",
+    "bpm": 168,
+    "prompt": "High-energy J-Pop anime opening theme, bright driving distorted guitars, rapid double-time pop-rock drums, sparkling piano runs, uplifting string stabs, energetic youthful female Japanese vocal, triumphant chorus modulation",
+    "lyrics": "[Verse 1]\n駆け出した朝のホームで\n見上げた空はまだ青すぎて\n胸の奥で鳴るベルの音\n知らない明日へ飛び乗るよ\n[Pre-Chorus]\n迷いさえ風に預けて\n今すぐドアを開け放つ\n[Chorus]\n星屑のレールを駆け抜けて\n光る未来へ手を伸ばそう\n何度転んでも立ち上がれる\n僕らの物語はここから始まる\n[Guitar Break]\n[Final Chorus]\n星屑のレールを駆け抜けて\n昨日を超えたその先へ"
+  },
+  "notes": "Fast 168 BPM paired with short syllabic Japanese lines matches classic 90-second TV-size anime opening pacing."
+}

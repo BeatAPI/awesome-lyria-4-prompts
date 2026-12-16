@@ -1,0 +1,24 @@
+{
+  "id": "lyria4-019",
+  "slug": "orchestral-boss-theme-citadel-instrumental",
+  "title": "Citadel of Embers Boss Theme (Instrumental)",
+  "category": "rock-cinematic-ost",
+  "category_label": "Rock, Cinematic & Game OST",
+  "language": "Instrumental",
+  "genre": "Epic Orchestral / Game OST",
+  "bpm": 144,
+  "action": "generate",
+  "section_tags": [
+    "[Instrumental]"
+  ],
+  "prompt": "Instrumental epic fantasy RPG boss battle soundtrack, no solo lyrics, thunderous taiko and orchestral timpani, urgent ostinato cello and violin strings, heroic French horns, dramatic wordless Latin-style choir swells, wide concert hall acoustics",
+  "lyrics": "",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Citadel of Embers",
+    "bpm": 144,
+    "prompt": "Instrumental epic fantasy RPG boss battle soundtrack, no solo lyrics, thunderous taiko and orchestral timpani, urgent ostinato cello and violin strings, heroic French horns, dramatic wordless Latin-style choir swells, wide concert hall acoustics"
+  },
+  "notes": "Wordless choir swells keep cinematic grandeur without introducing distracting spoken lyrics."
+}

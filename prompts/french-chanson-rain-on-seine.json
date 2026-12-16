@@ -1,0 +1,28 @@
+{
+  "id": "lyria4-010",
+  "slug": "french-chanson-rain-on-seine",
+  "title": "Pluie sur la Seine French Chanson",
+  "category": "indie-folk-acoustic",
+  "category_label": "Indie, Folk & Acoustic",
+  "language": "French",
+  "genre": "Modern French Chanson",
+  "bpm": 86,
+  "action": "generate",
+  "section_tags": [
+    "[Verse 1]",
+    "[Chorus]",
+    "[Accordion Interlude]",
+    "[Chorus]"
+  ],
+  "prompt": "Modern Parisian acoustic chanson, intimate breathy French female vocal, nylon guitar waltz picking, gentle accordion sustain, warm double bass, soft brushed snare, rainy evening boulevard atmosphere",
+  "lyrics": "[Verse 1]\nLes lampadaires dansent sur les pavés mouillés\nUn café chaud brûle au bout de nos doigts\nParis respire sous un ciel argenté\nEt chaque goutte écrit ton prénom tout bas\n[Chorus]\nReste encore un peu sous la pluie sur la Seine\nLe temps s'endort quand nos mains se souviennent\nRien n'est plus doux que ce soir sans demain\nUn air d'accordéon au creux du chemin\n[Accordion Interlude]\n[Chorus]\nReste encore un peu sous la pluie sur la Seine\nParis s'illumine au rythme de nos pas",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Pluie sur la Seine",
+    "bpm": 86,
+    "prompt": "Modern Parisian acoustic chanson, intimate breathy French female vocal, nylon guitar waltz picking, gentle accordion sustain, warm double bass, soft brushed snare, rainy evening boulevard atmosphere",
+    "lyrics": "[Verse 1]\nLes lampadaires dansent sur les pavés mouillés\nUn café chaud brûle au bout de nos doigts\nParis respire sous un ciel argenté\nEt chaque goutte écrit ton prénom tout bas\n[Chorus]\nReste encore un peu sous la pluie sur la Seine\nLe temps s'endort quand nos mains se souviennent\nRien n'est plus doux que ce soir sans demain\nUn air d'accordéon au creux du chemin\n[Accordion Interlude]\n[Chorus]\nReste encore un peu sous la pluie sur la Seine\nParis s'illumine au rythme de nos pas"
+  },
+  "notes": "Clean French pronunciation and acoustic balance; works great as a source track for style remixing."
+}

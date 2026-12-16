@@ -1,0 +1,29 @@
+{
+  "id": "lyria4-016",
+  "slug": "outrun-synthwave-neon-overpass",
+  "title": "Neon Overpass Outrun Synthwave",
+  "category": "electronic-synthwave-club",
+  "category_label": "Electronic, Synthwave & Club",
+  "language": "English",
+  "genre": "1980s Outrun Synthwave",
+  "bpm": 115,
+  "action": "generate",
+  "section_tags": [
+    "[Intro]",
+    "[Verse 1]",
+    "[Chorus]",
+    "[Synth Solo]",
+    "[Outro]"
+  ],
+  "prompt": "Retro 1980s Outrun synthwave, gated reverb LinnDrum snare, rolling 16th-note analog sawtooth bassline, lush Prophet-5 brass pads, soaring nostalgic male vocal with chorus effect, neon highway night aesthetics",
+  "lyrics": "[Verse 1]\nDashboard glowing magenta at eighty-five\nRain on the windshield keeping the night alive\nExit signs blur into streaks of electric blue\nChasing the horizon back to you\n[Chorus]\nDrive across the neon overpass tonight\nHeadlights cutting through the violet light\nAnalog heartbeat never fades away\nWe outrun the dawn until another day\n[Synth Solo]\n[Outro]\nNeon overpass, fading into magenta skies",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Neon Overpass",
+    "bpm": 115,
+    "prompt": "Retro 1980s Outrun synthwave, gated reverb LinnDrum snare, rolling 16th-note analog sawtooth bassline, lush Prophet-5 brass pads, soaring nostalgic male vocal with chorus effect, neon highway night aesthetics",
+    "lyrics": "[Verse 1]\nDashboard glowing magenta at eighty-five\nRain on the windshield keeping the night alive\nExit signs blur into streaks of electric blue\nChasing the horizon back to you\n[Chorus]\nDrive across the neon overpass tonight\nHeadlights cutting through the violet light\nAnalog heartbeat never fades away\nWe outrun the dawn until another day\n[Synth Solo]\n[Outro]\nNeon overpass, fading into magenta skies"
+  },
+  "notes": "Pair with Lyria 4 WAV download for clean video-editing sync in launch teasers or gaming edits."
+}

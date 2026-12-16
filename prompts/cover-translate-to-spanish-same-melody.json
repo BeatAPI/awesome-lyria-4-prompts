@@ -1,0 +1,24 @@
+{
+  "id": "lyria4-022",
+  "slug": "cover-translate-to-spanish-same-melody",
+  "title": "Cover: Translate Song Lyrics into Spanish (Same Melody)",
+  "category": "cover-translate",
+  "category_label": "Multilingual Cover & Style Remix",
+  "language": "Spanish (Translated)",
+  "genre": "Lyria 4 Exclusive Cover",
+  "bpm": null,
+  "action": "cover",
+  "section_tags": [
+    "[Cover Action]"
+  ],
+  "prompt": "Translate the lyrics into Spanish while keeping the same melody, tempo, and warm intimate vocal delivery",
+  "lyrics": "",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "cover",
+    "source_task_id": "REPLACE_WITH_YOUR_LYRIA4_TASK_ID",
+    "prompt": "Translate the lyrics into Spanish while keeping the same melody, tempo, and warm intimate vocal delivery",
+    "strength": 0.5
+  },
+  "notes": "Lyria 4 exclusive ($0.08/call). The response's tracks[0].lyrics contains the newly sung Spanish lyrics; experiment with strength (0-1)."
+}

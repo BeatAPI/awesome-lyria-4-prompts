@@ -1,0 +1,29 @@
+{
+  "id": "lyria4-007",
+  "slug": "kpop-hyper-gloss-neon-pulse",
+  "title": "Neon Pulse K-Pop Electro-Pop",
+  "category": "jpop-kpop-citypop",
+  "category_label": "J-Pop, K-Pop & City Pop",
+  "language": "Korean / English",
+  "genre": "K-Pop / UK Garage Pop",
+  "bpm": 132,
+  "action": "generate",
+  "section_tags": [
+    "[Verse 1]",
+    "[Pre-Chorus]",
+    "[Chorus]",
+    "[Post-Chorus]",
+    "[Bridge]"
+  ],
+  "prompt": "Sleek modern K-Pop with crisp UK garage two-step drums, bouncy sub bass, glossy plucked synths, layered bright female group vocals switching smoothly between Korean and English hooks, clean polished pop mix",
+  "lyrics": "[Verse 1]\n새벽 두 시 거울 속 반짝이는 빛\n심장 소리 맞춰서 step into the beat\n어제보다 선명해진 나의 silhouette\n망설이지 말고 지금 turn it up\n[Pre-Chorus]\n숨을 고르고 눈을 맞춘 순간\n온 세상이 우리 쪽으로 기울어\n[Chorus]\nFeel that neon pulse running through the night\n빛을 따라 달려가 higher than the sky\n멈추지 마 지금 이 리듬 속에서\nWe light up the city, shining so bright\n[Post-Chorus]\nDa-da-da, neon pulse, never slow it down\n[Bridge]\n잠시 멈춘 시간 속에 속삭여\nReady for the drop, here we go again",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Neon Pulse",
+    "bpm": 132,
+    "prompt": "Sleek modern K-Pop with crisp UK garage two-step drums, bouncy sub bass, glossy plucked synths, layered bright female group vocals switching smoothly between Korean and English hooks, clean polished pop mix",
+    "lyrics": "[Verse 1]\n새벽 두 시 거울 속 반짝이는 빛\n심장 소리 맞춰서 step into the beat\n어제보다 선명해진 나의 silhouette\n망설이지 말고 지금 turn it up\n[Pre-Chorus]\n숨을 고르고 눈을 맞춘 순간\n온 세상이 우리 쪽으로 기울어\n[Chorus]\nFeel that neon pulse running through the night\n빛을 따라 달려가 higher than the sky\n멈추지 마 지금 이 리듬 속에서\nWe light up the city, shining so bright\n[Post-Chorus]\nDa-da-da, neon pulse, never slow it down\n[Bridge]\n잠시 멈춘 시간 속에 속삭여\nReady for the drop, here we go again"
+  },
+  "notes": "Code-switching Korean verses with English chorus hooks works naturally on Lyria 4 without accent drift."
+}

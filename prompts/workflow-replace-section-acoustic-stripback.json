@@ -1,0 +1,25 @@
+{
+  "id": "lyria4-027",
+  "slug": "workflow-replace-section-acoustic-stripback",
+  "title": "Workflow: Replace Seconds 10–20 with Solo Acoustic Guitar",
+  "category": "studio-workflows",
+  "category_label": "Extend, Replace, Upload & Lyrics Workflows",
+  "language": "Same as Source",
+  "genre": "Replace Section Action ($0.08)",
+  "bpm": null,
+  "action": "replace_section",
+  "section_tags": [
+    "[Replace 10s–20s]"
+  ],
+  "prompt": "Strip out drums and synths in this window; keep only intimate fingerpicked acoustic guitar and close breathy lead vocal",
+  "lyrics": "",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "replace_section",
+    "source_task_id": "REPLACE_WITH_YOUR_LYRIA4_TASK_ID",
+    "section_start": 10,
+    "section_end": 20,
+    "prompt": "Strip out drums and synths in this window; keep only intimate fingerpicked acoustic guitar and close breathy lead vocal"
+  },
+  "notes": "section_end must be strictly greater than section_start; returns the full song with only [10s, 20s] rewritten."
+}

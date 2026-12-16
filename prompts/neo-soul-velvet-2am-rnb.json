@@ -1,0 +1,29 @@
+{
+  "id": "lyria4-012",
+  "slug": "neo-soul-velvet-2am-rnb",
+  "title": "Velvet 2 AM Neo-Soul R&B",
+  "category": "rnb-soul-lofi",
+  "category_label": "R&B, Soul & Lo-Fi",
+  "language": "English",
+  "genre": "Neo-Soul / Alternative R&B",
+  "bpm": 82,
+  "action": "generate",
+  "section_tags": [
+    "[Verse 1]",
+    "[Chorus]",
+    "[Verse 2]",
+    "[Bridge]",
+    "[Outro]"
+  ],
+  "prompt": "Lush late-night Neo-Soul and R&B, laid-back Dilla-inspired swung drums, warm Rhodes jazz 9th chords, deep round fingerstyle electric bass, silky falsetto male vocal with dreamy layered background harmonies",
+  "lyrics": "[Verse 1]\nAmber vinyl spinning slow across the wooden floor\nRaindrops drawing silver lines against the balcony door\nYou pour the chamomile and hum a quiet chord\nEverything we rushed all week doesn't matter anymore\n[Chorus]\nStay in this velvet 2 AM glow\nNowhere to hurry, nowhere to go\nLet the bassline carry every unspoken word\nSoftest melody the midnight ever heard\n[Bridge]\nDim the lamp, let the Rhodes ring out\nNo static left, no room for doubt\n[Outro]\nVelvet 2 AM, breathe it in slow",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Velvet 2 AM",
+    "bpm": 82,
+    "prompt": "Lush late-night Neo-Soul and R&B, laid-back Dilla-inspired swung drums, warm Rhodes jazz 9th chords, deep round fingerstyle electric bass, silky falsetto male vocal with dreamy layered background harmonies",
+    "lyrics": "[Verse 1]\nAmber vinyl spinning slow across the wooden floor\nRaindrops drawing silver lines against the balcony door\nYou pour the chamomile and hum a quiet chord\nEverything we rushed all week doesn't matter anymore\n[Chorus]\nStay in this velvet 2 AM glow\nNowhere to hurry, nowhere to go\nLet the bassline carry every unspoken word\nSoftest melody the midnight ever heard\n[Bridge]\nDim the lamp, let the Rhodes ring out\nNo static left, no room for doubt\n[Outro]\nVelvet 2 AM, breathe it in slow"
+  },
+  "notes": "Calling out 'jazz 9th chords' and 'laid-back swung drums' strongly shapes Lyria 4's harmonic vocabulary."
+}

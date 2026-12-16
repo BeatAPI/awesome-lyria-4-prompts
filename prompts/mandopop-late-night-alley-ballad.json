@@ -1,0 +1,29 @@
+{
+  "id": "lyria4-002",
+  "slug": "mandopop-late-night-alley-ballad",
+  "title": "Late-Night Alley Mandopop Ballad",
+  "category": "pop-mandopop",
+  "category_label": "Pop & Mandopop",
+  "language": "Chinese (Mandarin)",
+  "genre": "Mandopop Ballad",
+  "bpm": 76,
+  "action": "generate",
+  "section_tags": [
+    "[Verse 1]",
+    "[Chorus]",
+    "[Verse 2]",
+    "[Bridge]",
+    "[Final Chorus]"
+  ],
+  "prompt": "Intimate Mandopop ballad, warm breathy female vocal, felt upright piano, fingerpicked acoustic guitar, subtle cello counter-melody entering on the second chorus, late-night urban melancholy",
+  "lyrics": "[Verse 1]\n晚风顺着旧巷慢慢吹凉\n便利店的灯把影子拉得很长\n那句没说完的话藏在衣领\n路过橱窗才发现雨已经停\n[Chorus]\n如果时间能倒回那个夜晚\n我会把伞再往你那边倾一点\n就算城市总催着人往前走\n也想留一段歌陪你到天亮\n[Bridge]\n人来人往的站台换了季节\n只有那段旋律还留在耳边\n[Final Chorus]\n等清晨第一班车穿过街角\n我们各自走向温柔的破晓",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Late-Night Alley",
+    "bpm": 76,
+    "prompt": "Intimate Mandopop ballad, warm breathy female vocal, felt upright piano, fingerpicked acoustic guitar, subtle cello counter-melody entering on the second chorus, late-night urban melancholy",
+    "lyrics": "[Verse 1]\n晚风顺着旧巷慢慢吹凉\n便利店的灯把影子拉得很长\n那句没说完的话藏在衣领\n路过橱窗才发现雨已经停\n[Chorus]\n如果时间能倒回那个夜晚\n我会把伞再往你那边倾一点\n就算城市总催着人往前走\n也想留一段歌陪你到天亮\n[Bridge]\n人来人往的站台换了季节\n只有那段旋律还留在耳边\n[Final Chorus]\n等清晨第一班车穿过街角\n我们各自走向温柔的破晓"
+  },
+  "notes": "Great baseline track to pair later with action=cover for Japanese or Spanish lyric translation on the same melody."
+}

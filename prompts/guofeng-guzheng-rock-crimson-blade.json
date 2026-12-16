@@ -1,0 +1,29 @@
+{
+  "id": "lyria4-020",
+  "slug": "guofeng-guzheng-rock-crimson-blade",
+  "title": "Crimson Blade Guofeng Guzheng Rock",
+  "category": "rock-cinematic-ost",
+  "category_label": "Rock, Cinematic & Game OST",
+  "language": "Chinese (Mandarin)",
+  "genre": "Guofeng Rock / Wuxia Metal",
+  "bpm": 148,
+  "action": "generate",
+  "section_tags": [
+    "[Intro]",
+    "[Verse 1]",
+    "[Chorus]",
+    "[Guzheng & Guitar Duel]",
+    "[Final Chorus]"
+  ],
+  "prompt": "Epic Chinese Guofeng rock anthem, rapid virtuosic guzheng and pipa plucks fused with crunchy modern electric guitar riffs, thunderous Chinese war drums, soaring dizi bamboo flute, powerful dramatic male Mandarin rock vocal",
+  "lyrics": "[Verse 1]\n风卷残云立于孤峰之巅\n长剑出鞘映照满天赤焰\n江湖万里何曾畏惧风雪\n一声长啸震碎沉沉长夜\n[Chorus]\n破浪乘风 燃尽千山霜雪\n少年热血 敢与天地争锋\n鼓声如雷 唤醒沉睡长空\n一曲肝胆 照亮万里苍穹\n[Guzheng & Guitar Duel]\n[Final Chorus]\n破浪乘风 燃尽千山霜雪\n剑指星河 不负此生峥嵘",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Crimson Blade",
+    "bpm": 148,
+    "prompt": "Epic Chinese Guofeng rock anthem, rapid virtuosic guzheng and pipa plucks fused with crunchy modern electric guitar riffs, thunderous Chinese war drums, soaring dizi bamboo flute, powerful dramatic male Mandarin rock vocal",
+    "lyrics": "[Verse 1]\n风卷残云立于孤峰之巅\n长剑出鞘映照满天赤焰\n江湖万里何曾畏惧风雪\n一声长啸震碎沉沉长夜\n[Chorus]\n破浪乘风 燃尽千山霜雪\n少年热血 敢与天地争锋\n鼓声如雷 唤醒沉睡长空\n一曲肝胆 照亮万里苍穹\n[Guzheng & Guitar Duel]\n[Final Chorus]\n破浪乘风 燃尽千山霜雪\n剑指星河 不负此生峥嵘"
+  },
+  "notes": "Combining traditional Chinese instruments (guzheng, pipa, dizi, war drums) with rock guitars delivers dramatic game-trailer impact."
+}

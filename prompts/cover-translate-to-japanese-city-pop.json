@@ -1,0 +1,24 @@
+{
+  "id": "lyria4-023",
+  "slug": "cover-translate-to-japanese-city-pop",
+  "title": "Cover: Translate to Japanese + City Pop Remake",
+  "category": "cover-translate",
+  "category_label": "Multilingual Cover & Style Remix",
+  "language": "Japanese (Translated)",
+  "genre": "City Pop Cover",
+  "bpm": null,
+  "action": "cover",
+  "section_tags": [
+    "[Cover Action]"
+  ],
+  "prompt": "Translate the lyrics into natural Japanese and remake the arrangement as 1980s Tokyo City Pop with slap bass, DX7 electric piano, and crisp funk guitar while keeping the core hook melody",
+  "lyrics": "",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "cover",
+    "source_task_id": "REPLACE_WITH_YOUR_LYRIA4_TASK_ID",
+    "prompt": "Translate the lyrics into natural Japanese and remake the arrangement as 1980s Tokyo City Pop with slap bass, DX7 electric piano, and crisp funk guitar while keeping the core hook melody",
+    "strength": 0.6
+  },
+  "notes": "Combines cross-language localization and genre transformation in a single $0.08 Lyria 4 cover call."
+}

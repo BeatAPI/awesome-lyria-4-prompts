@@ -1,0 +1,28 @@
+{
+  "id": "lyria4-021",
+  "slug": "shoegaze-dream-pop-haze",
+  "title": "Violet Static 90s Shoegaze",
+  "category": "rock-cinematic-ost",
+  "category_label": "Rock, Cinematic & Game OST",
+  "language": "English",
+  "genre": "90s Shoegaze / Dream Pop",
+  "bpm": 128,
+  "action": "generate",
+  "section_tags": [
+    "[Verse 1]",
+    "[Chorus]",
+    "[Wall of Sound Bridge]",
+    "[Outro]"
+  ],
+  "prompt": "1990s British shoegaze and dream pop, lush wall of reverse-reverb fuzzy Jazzmaster guitars, driving steady live drums, melodic fuzz bass, ethereal half-buried dreamy female vocal floating inside the guitar haze",
+  "lyrics": "[Verse 1]\nFeedback blooming like lavender smoke\nTrain windows blurring every word you spoke\nStatic humming softly through the afternoon\nSpinning silver circles underneath the moon\n[Chorus]\nFall into the violet static haze\nLose the sharp edges of ordinary days\nLouder than the thunder, softer than the rain\nLet the wall of guitars wash away the gray\n[Wall of Sound Bridge]\n[Outro]\nFloating in the haze, fading into white noise",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Violet Static",
+    "bpm": 128,
+    "prompt": "1990s British shoegaze and dream pop, lush wall of reverse-reverb fuzzy Jazzmaster guitars, driving steady live drums, melodic fuzz bass, ethereal half-buried dreamy female vocal floating inside the guitar haze",
+    "lyrics": "[Verse 1]\nFeedback blooming like lavender smoke\nTrain windows blurring every word you spoke\nStatic humming softly through the afternoon\nSpinning silver circles underneath the moon\n[Chorus]\nFall into the violet static haze\nLose the sharp edges of ordinary days\nLouder than the thunder, softer than the rain\nLet the wall of guitars wash away the gray\n[Wall of Sound Bridge]\n[Outro]\nFloating in the haze, fading into white noise"
+  },
+  "notes": "Using 'half-buried dreamy female vocal' and 'reverse-reverb Jazzmaster guitars' hits authentic shoegaze mix depth."
+}

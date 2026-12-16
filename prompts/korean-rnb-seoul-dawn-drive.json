@@ -1,0 +1,28 @@
+{
+  "id": "lyria4-014",
+  "slug": "korean-rnb-seoul-dawn-drive",
+  "title": "Seoul Dawn Drive Korean R&B",
+  "category": "rnb-soul-lofi",
+  "category_label": "R&B, Soul & Lo-Fi",
+  "language": "Korean",
+  "genre": "Korean R&B / Slow Jam",
+  "bpm": 88,
+  "action": "generate",
+  "section_tags": [
+    "[Verse 1]",
+    "[Pre-Chorus]",
+    "[Chorus]",
+    "[Outro]"
+  ],
+  "prompt": "Smooth Korean R&B slow jam, moody electric guitar reverb chords, crisp trap-influenced hi-hats, warm analog synth bass, soulful airy Korean male vocal with delicate falsetto ad-libs, Han River dawn mood",
+  "lyrics": "[Verse 1]\n강변북로 위로 번지는 옅은 푸른빛\n라디오 볼륨을 낮추고 너를 떠올려\n식어가는 커피 향기 남은 조수석\n아직 끝나지 않은 어제의 대화들\n[Pre-Chorus]\n창문을 조금 열면 차가운 새벽 공기\n조용히 네 이름을 불러봐\n[Chorus]\n서울의 새벽을 함께 달려줘\n불빛이 사라질 때까지 곁에 있어줘\n말없이 이어지는 우리만의 멜로디\n이 밤이 천천히 흘러가도록\n[Outro]\n강물 위로 스며드는 새벽빛처럼",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Seoul Dawn Drive",
+    "bpm": 88,
+    "prompt": "Smooth Korean R&B slow jam, moody electric guitar reverb chords, crisp trap-influenced hi-hats, warm analog synth bass, soulful airy Korean male vocal with delicate falsetto ad-libs, Han River dawn mood",
+    "lyrics": "[Verse 1]\n강변북로 위로 번지는 옅은 푸른빛\n라디오 볼륨을 낮추고 너를 떠올려\n식어가는 커피 향기 남은 조수석\n아직 끝나지 않은 어제의 대화들\n[Pre-Chorus]\n창문을 조금 열면 차가운 새벽 공기\n조용히 네 이름을 불러봐\n[Chorus]\n서울의 새벽을 함께 달려줘\n불빛이 사라질 때까지 곁에 있어줘\n말없이 이어지는 우리만의 멜로디\n이 밤이 천천히 흘러가도록\n[Outro]\n강물 위로 스며드는 새벽빛처럼"
+  },
+  "notes": "Demonstrates clean Korean vocal phrasing over minimalist R&B space."
+}

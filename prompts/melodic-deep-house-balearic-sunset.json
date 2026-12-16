@@ -1,0 +1,29 @@
+{
+  "id": "lyria4-017",
+  "slug": "melodic-deep-house-balearic-sunset",
+  "title": "Balearic Sunset Melodic Deep House",
+  "category": "electronic-synthwave-club",
+  "category_label": "Electronic, Synthwave & Club",
+  "language": "English",
+  "genre": "Melodic Deep House",
+  "bpm": 124,
+  "action": "generate",
+  "section_tags": [
+    "[Verse 1]",
+    "[Build]",
+    "[Drop / Chorus]",
+    "[Breakdown]",
+    "[Final Drop]"
+  ],
+  "prompt": "Warm Balearic melodic deep house, four-on-the-floor punchy kick, hypnotic marimba pluck arpeggio, warm analog sub bass, airy ethereal female vocal chops and toplines, sunset beach club atmosphere, clean club master",
+  "lyrics": "[Verse 1]\nGolden salt air drifting over the terrace\nShadows stretching slow across the water\n[Build]\nHold the moment, feel the pulse begin to climb\n[Drop / Chorus]\nStay in the sunset light, let the rhythm breathe\nFloating on the tide with the bass underneath\n[Breakdown]\nJust the warm chords and the ocean sky\n[Final Drop]\nStay in the sunset light, let the rhythm breathe",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Balearic Sunset",
+    "bpm": 124,
+    "prompt": "Warm Balearic melodic deep house, four-on-the-floor punchy kick, hypnotic marimba pluck arpeggio, warm analog sub bass, airy ethereal female vocal chops and toplines, sunset beach club atmosphere, clean club master",
+    "lyrics": "[Verse 1]\nGolden salt air drifting over the terrace\nShadows stretching slow across the water\n[Build]\nHold the moment, feel the pulse begin to climb\n[Drop / Chorus]\nStay in the sunset light, let the rhythm breathe\nFloating on the tide with the bass underneath\n[Breakdown]\nJust the warm chords and the ocean sky\n[Final Drop]\nStay in the sunset light, let the rhythm breathe"
+  },
+  "notes": "Explicit [Build], [Drop / Chorus], and [Breakdown] markers give clean club-style phrasing."
+}

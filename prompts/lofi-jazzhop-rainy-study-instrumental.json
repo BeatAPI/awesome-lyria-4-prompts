@@ -1,0 +1,24 @@
+{
+  "id": "lyria4-013",
+  "slug": "lofi-jazzhop-rainy-study-instrumental",
+  "title": "Rainy Bookshop Lo-Fi Jazzhop (Instrumental)",
+  "category": "rnb-soul-lofi",
+  "category_label": "R&B, Soul & Lo-Fi",
+  "language": "Instrumental",
+  "genre": "Lo-Fi Hip-Hop / Jazzhop",
+  "bpm": 78,
+  "action": "generate",
+  "section_tags": [
+    "[Instrumental]"
+  ],
+  "prompt": "Instrumental lo-fi jazzhop beat, no vocals, dusty vinyl crackle, mellow Rhodes electric piano seventh chords, muted jazz trumpet phrases, boom-bap dusty snare, warm sub bass, cozy rainy Tokyo bookshop study vibe",
+  "lyrics": "",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Rainy Bookshop Lo-Fi",
+    "bpm": 78,
+    "prompt": "Instrumental lo-fi jazzhop beat, no vocals, dusty vinyl crackle, mellow Rhodes electric piano seventh chords, muted jazz trumpet phrases, boom-bap dusty snare, warm sub bass, cozy rainy Tokyo bookshop study vibe"
+  },
+  "notes": "Zero-vocal lo-fi beat ready for podcasts, coding streams, or chaining with action=extend for longer loops."
+}

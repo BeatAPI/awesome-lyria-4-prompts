@@ -1,0 +1,29 @@
+{
+  "id": "lyria4-003",
+  "slug": "chart-synth-pop-midnight-rooftop",
+  "title": "Midnight Rooftop Synth-Pop Anthem",
+  "category": "pop-mandopop",
+  "category_label": "Pop & Mandopop",
+  "language": "English",
+  "genre": "Modern Synth-Pop",
+  "bpm": 118,
+  "action": "generate",
+  "section_tags": [
+    "[Verse 1]",
+    "[Pre-Chorus]",
+    "[Chorus]",
+    "[Bridge]",
+    "[Chorus]"
+  ],
+  "prompt": "Modern chart synth-pop anthem, punchy analog Juno pads, tight sidechained sub bass, crisp snare claps, shimmering arpeggio synth, charismatic soaring female lead vocal with wide chorus backing stacks",
+  "lyrics": "[Verse 1]\nSkyline blinking in amber and chrome\nKeys in my pocket, a mile from home\nStatic fades out when the bassline hits\nTurning the concrete into velvet lights\n[Pre-Chorus]\nCount down three, let the elevator rise\nWhole downtown glowing under midnight skies\n[Chorus]\nMeet me on the rooftop after twelve\nEvery neon heartbeat ringing like a bell\nHands up to the radio, don't look down\nWe own the night above this sleeping town\n[Bridge]\nDrop the drums, let the synth hold breath\nOne spark left in the silhouette\n[Chorus]\nMeet me on the rooftop after twelve\nWe own the night above this sleeping town",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Midnight Rooftop",
+    "bpm": 118,
+    "prompt": "Modern chart synth-pop anthem, punchy analog Juno pads, tight sidechained sub bass, crisp snare claps, shimmering arpeggio synth, charismatic soaring female lead vocal with wide chorus backing stacks",
+    "lyrics": "[Verse 1]\nSkyline blinking in amber and chrome\nKeys in my pocket, a mile from home\nStatic fades out when the bassline hits\nTurning the concrete into velvet lights\n[Pre-Chorus]\nCount down three, let the elevator rise\nWhole downtown glowing under midnight skies\n[Chorus]\nMeet me on the rooftop after twelve\nEvery neon heartbeat ringing like a bell\nHands up to the radio, don't look down\nWe own the night above this sleeping town\n[Bridge]\nDrop the drums, let the synth hold breath\nOne spark left in the silhouette\n[Chorus]\nMeet me on the rooftop after twelve\nWe own the night above this sleeping town"
+  },
+  "notes": "Clear [Bridge] arrangement cue ('Drop the drums, let the synth hold breath') produces a clean dynamic lift before the final chorus."
+}

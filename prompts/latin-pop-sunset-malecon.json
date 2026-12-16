@@ -1,0 +1,29 @@
+{
+  "id": "lyria4-004",
+  "slug": "latin-pop-sunset-malecon",
+  "title": "Sunset Malecón Latin Pop",
+  "category": "pop-mandopop",
+  "category_label": "Pop & Mandopop",
+  "language": "Spanish",
+  "genre": "Latin Pop / Acoustic Reggaeton",
+  "bpm": 98,
+  "action": "generate",
+  "section_tags": [
+    "[Verse 1]",
+    "[Pre-Chorus]",
+    "[Chorus]",
+    "[Bridge]",
+    "[Outro]"
+  ],
+  "prompt": "Sunlit Latin pop with nylon-string Spanish guitar riffs, warm dembow percussion, smooth male tenor vocal with sunlit harmonies, brass stabs on the chorus, crisp summer coastal energy",
+  "lyrics": "[Verse 1]\nCae el sol dorado sobre el malecón\nTu risa en la brisa cambia la estación\nBailan las palmeras con el mar azul\nTodo el horizonte brilla como tú\n[Pre-Chorus]\nSube el ritmo suave, quédate aquí\nQue la noche entera empieza por ti\n[Chorus]\nBaila conmigo bajo el cielo en fuego\nSin mirar relojes, sin decir hasta luego\nSuena la guitarra frente al mar abierto\nContigo este verano se volvió eterno\n[Bridge]\nPalmas en el aire, arena en los pies\nCantamos este coro una y otra vez\n[Outro]\nBajo el cielo en fuego, quédate hasta el amanecer",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Sunset Malecon",
+    "bpm": 98,
+    "prompt": "Sunlit Latin pop with nylon-string Spanish guitar riffs, warm dembow percussion, smooth male tenor vocal with sunlit harmonies, brass stabs on the chorus, crisp summer coastal energy",
+    "lyrics": "[Verse 1]\nCae el sol dorado sobre el malecón\nTu risa en la brisa cambia la estación\nBailan las palmeras con el mar azul\nTodo el horizonte brilla como tú\n[Pre-Chorus]\nSube el ritmo suave, quédate aquí\nQue la noche entera empieza por ti\n[Chorus]\nBaila conmigo bajo el cielo en fuego\nSin mirar relojes, sin decir hasta luego\nSuena la guitarra frente al mar abierto\nContigo este verano se volvió eterno\n[Bridge]\nPalmas en el aire, arena en los pies\nCantamos este coro una y otra vez\n[Outro]\nBajo el cielo en fuego, quédate hasta el amanecer"
+  },
+  "notes": "Native Spanish lyric phrasing locks closely onto the 98 BPM nylon-guitar dembow pocket."
+}

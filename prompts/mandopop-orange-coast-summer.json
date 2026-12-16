@@ -1,0 +1,29 @@
+{
+  "id": "lyria4-001",
+  "slug": "mandopop-orange-coast-summer",
+  "title": "Orange Coast Summer Mandopop",
+  "category": "pop-mandopop",
+  "category_label": "Pop & Mandopop",
+  "language": "Chinese (Mandarin)",
+  "genre": "Mandopop / Summer Pop",
+  "bpm": 106,
+  "action": "generate",
+  "section_tags": [
+    "[Verse 1]",
+    "[Pre-Chorus]",
+    "[Chorus]",
+    "[Bridge]",
+    "[Outro]"
+  ],
+  "prompt": "Mandopop summer pop, bright female lead vocal with airy harmonies, crisp acoustic guitar strum, warm Rhodes electric piano, light tropical rimshot percussion, clean melodic bassline, sunlit coastal mix",
+  "lyrics": "[Verse 1]\n冰镇橘子汽水冒着细碎的泡\n海风把白衬衫吹成帆船的角\n沿着海岸线骑车穿过傍晚的光\n你的笑声比潮汐更先靠岸\n[Pre-Chorus]\n云层染上淡淡的桃红\n耳机分你一半循环的梦\n[Chorus]\n就在橘子海岸停住夏天\n把心跳写进浪花的节拍里面\n不用追问明天风往哪边\n此刻阳光正好落在你眉间\n[Bridge]\n远处灯塔慢慢亮起微光\n沙砾还留着白天的滚烫\n[Outro]\n海浪退去又回来\n这个盛夏不会散场",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Orange Coast Summer",
+    "bpm": 106,
+    "prompt": "Mandopop summer pop, bright female lead vocal with airy harmonies, crisp acoustic guitar strum, warm Rhodes electric piano, light tropical rimshot percussion, clean melodic bassline, sunlit coastal mix",
+    "lyrics": "[Verse 1]\n冰镇橘子汽水冒着细碎的泡\n海风把白衬衫吹成帆船的角\n沿着海岸线骑车穿过傍晚的光\n你的笑声比潮汐更先靠岸\n[Pre-Chorus]\n云层染上淡淡的桃红\n耳机分你一半循环的梦\n[Chorus]\n就在橘子海岸停住夏天\n把心跳写进浪花的节拍里面\n不用追问明天风往哪边\n此刻阳光正好落在你眉间\n[Bridge]\n远处灯塔慢慢亮起微光\n沙砾还留着白天的滚烫\n[Outro]\n海浪退去又回来\n这个盛夏不会散场"
+  },
+  "notes": "Lyria 4 automatically paces the full 2-minute arrangement around your Mandarin section tags; omit duration on lyria-4 generate."
+}

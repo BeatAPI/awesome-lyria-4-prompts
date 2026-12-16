@@ -1,0 +1,25 @@
+{
+  "id": "lyria4-026",
+  "slug": "workflow-extend-piano-break-final-chorus",
+  "title": "Workflow: Extend Song from 60s with Piano Break & Final Chorus",
+  "category": "studio-workflows",
+  "category_label": "Extend, Replace, Upload & Lyrics Workflows",
+  "language": "Same as Source",
+  "genre": "Extend Action ($0.08)",
+  "bpm": null,
+  "action": "extend",
+  "section_tags": [
+    "[Extend from 60s]"
+  ],
+  "prompt": "Drop into an intimate solo piano break for 8 bars, build with swelling strings, then launch into the final chorus one step higher with soaring backing harmonies and a clean fade-out",
+  "lyrics": "",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "extend",
+    "source_task_id": "REPLACE_WITH_YOUR_LYRIA4_TASK_ID",
+    "continue_at": 60,
+    "duration": 45,
+    "prompt": "Drop into an intimate solo piano break for 8 bars, build with swelling strings, then launch into the final chorus one step higher with soaring backing harmonies and a clean fade-out"
+  },
+  "notes": "action=extend returns the song up to continue_at followed by the newly generated continuation (duration adds up to 164s)."
+}

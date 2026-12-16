@@ -1,0 +1,28 @@
+{
+  "id": "lyria4-015",
+  "slug": "vintage-motown-soul-brass",
+  "title": "Golden Street Motown Soul",
+  "category": "rnb-soul-lofi",
+  "category_label": "R&B, Soul & Lo-Fi",
+  "language": "English",
+  "genre": "Vintage 1960s Soul / Motown",
+  "bpm": 116,
+  "action": "generate",
+  "section_tags": [
+    "[Verse 1]",
+    "[Chorus]",
+    "[Horn Break]",
+    "[Chorus]"
+  ],
+  "prompt": "Authentic 1960s Motown soul band, tambourine and tight live pocket drums, melodic flatwound electric bass, punchy horn section stabs, warm Hammond organ, powerhouse female soul vocal with call-and-response backing choir",
+  "lyrics": "[Verse 1]\nWalking down Golden Street with the sun on my face\nEvery step keeping time with the band in this place\nNeighbors waving from the porch while the brass starts to blow\nGot a joy in my pocket that I gotta let show\n[Chorus]\nOh, keep the music rolling all day long\nLift your hands up high and sing along\nWhen the horns come in and the bassline climbs\nEvery heavy cloud leaves the sky behind\n[Horn Break]\n[Chorus]\nOh, keep the music rolling all day long\nLift your hands up high and sing along",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Golden Street Soul",
+    "bpm": 116,
+    "prompt": "Authentic 1960s Motown soul band, tambourine and tight live pocket drums, melodic flatwound electric bass, punchy horn section stabs, warm Hammond organ, powerhouse female soul vocal with call-and-response backing choir",
+    "lyrics": "[Verse 1]\nWalking down Golden Street with the sun on my face\nEvery step keeping time with the band in this place\nNeighbors waving from the porch while the brass starts to blow\nGot a joy in my pocket that I gotta let show\n[Chorus]\nOh, keep the music rolling all day long\nLift your hands up high and sing along\nWhen the horns come in and the bassline climbs\nEvery heavy cloud leaves the sky behind\n[Horn Break]\n[Chorus]\nOh, keep the music rolling all day long\nLift your hands up high and sing along"
+  },
+  "notes": "Flatwound bass + Hammond organ + tambourine produces convincing vintage analog cohesion."
+}

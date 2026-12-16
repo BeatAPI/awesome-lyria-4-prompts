@@ -1,0 +1,29 @@
+{
+  "id": "lyria4-005",
+  "slug": "tokyo-1984-city-pop-highway",
+  "title": "Tokyo 1984 Bayshore City Pop",
+  "category": "jpop-kpop-citypop",
+  "category_label": "J-Pop, K-Pop & City Pop",
+  "language": "Japanese",
+  "genre": "1980s Japanese City Pop",
+  "bpm": 114,
+  "action": "generate",
+  "section_tags": [
+    "[Intro]",
+    "[Verse 1]",
+    "[Chorus]",
+    "[Sax Solo]",
+    "[Chorus]"
+  ],
+  "prompt": "Authentic 1980s Japanese City Pop, slap electric bass, glassy DX7 electric piano, tight funk rhythm guitar, warm brass hits, silky smooth female Japanese vocal, analog tape sheen, nostalgic Tokyo bayshore drive",
+  "lyrics": "[Verse 1]\n湾岸線のライトが流れていく\nカセットテープのB面が回る夜\n窓を開ければ潮風の匂い\n遠いネオンが海に溶けていく\n[Chorus]\n真夜中のハイウェイ 君とドライブ\nきらめく街を追い越して\n止まらないリズム 甘い予感\n朝までこのまま踊らせて\n[Sax Solo]\n[Chorus]\n真夜中のハイウェイ 君とドライブ\nきらめく街を追い越して",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Bayshore 1984",
+    "bpm": 114,
+    "prompt": "Authentic 1980s Japanese City Pop, slap electric bass, glassy DX7 electric piano, tight funk rhythm guitar, warm brass hits, silky smooth female Japanese vocal, analog tape sheen, nostalgic Tokyo bayshore drive",
+    "lyrics": "[Verse 1]\n湾岸線のライトが流れていく\nカセットテープのB面が回る夜\n窓を開ければ潮風の匂い\n遠いネオンが海に溶けていく\n[Chorus]\n真夜中のハイウェイ 君とドライブ\nきらめく街を追い越して\n止まらないリズム 甘い予感\n朝までこのまま踊らせて\n[Sax Solo]\n[Chorus]\n真夜中のハイウェイ 君とドライブ\nきらめく街を追い越して"
+  },
+  "notes": "Including an explicit [Sax Solo] tag reliably triggers an instrumental break between choruses."
+}

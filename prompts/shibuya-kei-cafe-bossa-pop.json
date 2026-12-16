@@ -1,0 +1,28 @@
+{
+  "id": "lyria4-008",
+  "slug": "shibuya-kei-cafe-bossa-pop",
+  "title": "Shibuya-Kei Sunday Cafe Bossa Pop",
+  "category": "jpop-kpop-citypop",
+  "category_label": "J-Pop, K-Pop & City Pop",
+  "language": "Japanese",
+  "genre": "Shibuya-Kei / Bossa Pop",
+  "bpm": 122,
+  "action": "generate",
+  "section_tags": [
+    "[Verse 1]",
+    "[Chorus]",
+    "[Flute Break]",
+    "[Chorus]"
+  ],
+  "prompt": "Playful Shibuya-kei lounge pop, acoustic bossa nova guitar chords, brushed snare drums, upright bass walking line, playful jazz flute counter-melody, light whispery Japanese female vocal, sunny Sunday cafe vibe",
+  "lyrics": "[Verse 1]\n日曜日のカフェテラス 甘いカプチーノ\nページをめくるたびに 揺れる木漏れ日\nレコードから流れる 古いボサノヴァ\n少しだけ背伸びして 街を眺めてる\n[Chorus]\nラララ 軽やかなステップで\nお気に入りの靴を鳴らそう\n何気ない午後がほら 映画みたいになる\n[Flute Break]\n[Chorus]\nラララ 軽やかなステップで\n風と一緒に歌い出そう",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Sunday Cafe Bossa",
+    "bpm": 122,
+    "prompt": "Playful Shibuya-kei lounge pop, acoustic bossa nova guitar chords, brushed snare drums, upright bass walking line, playful jazz flute counter-melody, light whispery Japanese female vocal, sunny Sunday cafe vibe",
+    "lyrics": "[Verse 1]\n日曜日のカフェテラス 甘いカプチーノ\nページをめくるたびに 揺れる木漏れ日\nレコードから流れる 古いボサノヴァ\n少しだけ背伸びして 街を眺めてる\n[Chorus]\nラララ 軽やかなステップで\nお気に入りの靴を鳴らそう\n何気ない午後がほら 映画みたいになる\n[Flute Break]\n[Chorus]\nラララ 軽やかなステップで\n風と一緒に歌い出そう"
+  },
+  "notes": "Ideal for lifestyle vlogs, coffee-shop backgrounds, and upbeat commercial brand reels."
+}

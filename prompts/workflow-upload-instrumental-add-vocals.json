@@ -1,0 +1,32 @@
+{
+  "id": "lyria4-028",
+  "slug": "workflow-upload-instrumental-add-vocals",
+  "title": "Workflow: Upload Your Own Instrumental ($0.01) + Add Vocals ($0.08)",
+  "category": "studio-workflows",
+  "category_label": "Extend, Replace, Upload & Lyrics Workflows",
+  "language": "English / Any",
+  "genre": "Upload + Extend Pipeline ($0.09 total)",
+  "bpm": null,
+  "action": "upload+extend",
+  "section_tags": [
+    "[Step 1: upload]",
+    "[Step 2: extend]"
+  ],
+  "prompt": "Add a warm expressive female vocal over the whole uploaded instrumental with subtle harmonies lifting on the chorus",
+  "lyrics": "",
+  "api_payload": {
+    "step_1_upload": {
+      "model": "lyria-4",
+      "action": "upload",
+      "audio_url": "https://example.com/my-instrumental.mp3"
+    },
+    "step_2_extend": {
+      "model": "lyria-4",
+      "action": "extend",
+      "source_task_id": "TASK_ID_FROM_STEP_1_UPLOAD",
+      "continue_at": 0,
+      "prompt": "Add a warm expressive female vocal over the whole uploaded instrumental with subtle harmonies lifting on the chorus"
+    }
+  },
+  "notes": "Lyria 4 exclusive. Upload instrumentals only (vocals in an uploaded file are not supported yet). Step 1 costs $0.01 and returns a track id; Step 2 costs $0.08."
+}

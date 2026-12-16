@@ -1,0 +1,24 @@
+{
+  "id": "lyria4-025",
+  "slug": "cover-folk-to-80s-synthwave",
+  "title": "Cover: Indie Folk → 80s Analog Synthwave",
+  "category": "cover-translate",
+  "category_label": "Multilingual Cover & Style Remix",
+  "language": "Same as Source",
+  "genre": "Synthwave Cover",
+  "bpm": null,
+  "action": "cover",
+  "section_tags": [
+    "[Cover Action]"
+  ],
+  "prompt": "Reimagine this song as 1980s analog synthwave with gated reverb drums, pulsing sawtooth bass, shimmering Juno pads, and nostalgic arena synth leads while preserving the vocal melody",
+  "lyrics": "",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "cover",
+    "source_task_id": "REPLACE_WITH_YOUR_LYRIA4_TASK_ID",
+    "prompt": "Reimagine this song as 1980s analog synthwave with gated reverb drums, pulsing sawtooth bass, shimmering Juno pads, and nostalgic arena synth leads while preserving the vocal melody",
+    "strength": 0.65
+  },
+  "notes": "Source task must be a succeeded lyria-4 song or lyria-4 upload."
+}

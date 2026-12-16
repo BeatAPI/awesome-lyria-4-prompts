@@ -1,0 +1,24 @@
+{
+  "id": "lyria4-018",
+  "slug": "cyberpunk-dark-electro-instrumental",
+  "title": "Sector Nine Cyberpunk Electro (Instrumental)",
+  "category": "electronic-synthwave-club",
+  "category_label": "Electronic, Synthwave & Club",
+  "language": "Instrumental",
+  "genre": "Cyberpunk / Industrial Midtempo",
+  "bpm": 102,
+  "action": "generate",
+  "section_tags": [
+    "[Instrumental]"
+  ],
+  "prompt": "Instrumental cyberpunk dark electro, no vocals, heavy distorted Reese bass, stomping industrial midtempo drums, metallic percussion hits, ominous modular synth arpeggios, gritty futuristic sci-fi trailer energy",
+  "lyrics": "",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Sector Nine",
+    "bpm": 102,
+    "prompt": "Instrumental cyberpunk dark electro, no vocals, heavy distorted Reese bass, stomping industrial midtempo drums, metallic percussion hits, ominous modular synth arpeggios, gritty futuristic sci-fi trailer energy"
+  },
+  "notes": "Built for sci-fi trailers, product launch demos, and action reels where no vocals should compete with voiceover."
+}

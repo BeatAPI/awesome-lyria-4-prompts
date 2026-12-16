@@ -1,0 +1,24 @@
+{
+  "id": "lyria4-011",
+  "slug": "nordic-felt-piano-instrumental",
+  "title": "Nordic Winter Felt Piano (Instrumental)",
+  "category": "indie-folk-acoustic",
+  "category_label": "Indie, Folk & Acoustic",
+  "language": "Instrumental",
+  "genre": "Neo-Classical / Minimalist Piano",
+  "bpm": 70,
+  "action": "generate",
+  "section_tags": [
+    "[Instrumental]"
+  ],
+  "prompt": "Instrumental only, no vocals. Intimate Nordic neo-classical solo felt upright piano with close hammer and pedal mechanics, joined gradually by a warm muted string quartet, contemplative snowfall stillness, wide cinematic reverb",
+  "lyrics": "",
+  "api_payload": {
+    "model": "lyria-4",
+    "action": "generate",
+    "title": "Nordic Winter Felt Piano",
+    "bpm": 70,
+    "prompt": "Instrumental only, no vocals. Intimate Nordic neo-classical solo felt upright piano with close hammer and pedal mechanics, joined gradually by a warm muted string quartet, contemplative snowfall stillness, wide cinematic reverb"
+  },
+  "notes": "Writing 'Instrumental only, no vocals' inside prompt (without lyrics) produces pure instrumental tracks on Lyria 4."
+}
