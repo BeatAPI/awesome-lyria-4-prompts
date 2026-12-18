@@ -1,16 +1,61 @@
 <p align="center">
-  <a href="https://beatapi.io/lyria-api">
+  <a href="https://beatapi.io/lyria-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-lyria-4-prompts">
     <img src="./assets/readme-hero.webp" alt="Lyria 4 Prompts Gallery by BeatAPI" width="100%" />
   </a>
 </p>
 
 # Awesome Lyria 4 Prompts
 
-Curated **Lyria 4 API** song prompts, multilingual lyric blueprints, genre-switching covers, and studio workflows ready to run on [BeatAPI Audio API](https://beatapi.io/lyria-api). Every recipe includes genre, BPM, section tags, copy-ready `prompt` + `lyrics`, and a contract-validated JSON payload (`data/prompts.json`, `data/prompts.csv`, `data/prompts.jsonl`).
+Curated **Lyria 4 API** song prompts, multilingual lyric blueprints, genre-switching covers, and studio workflows ready to run on [BeatAPI Audio API](https://beatapi.io/lyria-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-lyria-4-prompts). Every recipe includes genre, BPM, section tags, copy-ready `prompt` + `lyrics`, and a contract-validated JSON payload (`data/prompts.json`, `data/prompts.csv`, `data/prompts.jsonl`).
 
-**[Lyria 4 API](https://beatapi.io/lyria-api)** · **[API Docs](https://docs.beatapi.io/audio-api/lyria)** · **[Pricing](https://beatapi.io/pricing)** · **[API Client](https://github.com/BeatAPI/lyria-4-api)** · **[MCP Server](https://github.com/BeatAPI/lyria-4-mcp)** · **[n8n Node](https://github.com/BeatAPI/n8n-nodes-lyria-4)**
+**[Lyria 4 API](https://beatapi.io/lyria-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-lyria-4-prompts)** · **[API Docs](https://docs.beatapi.io/audio-api/lyria)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-lyria-4-prompts)** · **[API Client](https://github.com/BeatAPI/lyria-4-api)** · **[MCP Server](https://github.com/BeatAPI/lyria-4-mcp)** · **[n8n Node](https://github.com/BeatAPI/n8n-nodes-lyria-4)**
 
 **Categories:** [Pop & Mandopop](#pop--mandopop) · [J-Pop, K-Pop & City Pop](#j-pop-k-pop--city-pop) · [Indie, Folk & Acoustic](#indie-folk--acoustic) · [R&B, Soul & Lo-Fi](#rb-soul--lo-fi) · [Electronic, Synthwave & Club](#electronic-synthwave--club) · [Rock, Cinematic & Game OST](#rock-cinematic--game-ost) · [Multilingual Cover & Style Remix](#multilingual-cover--style-remix) · [Extend, Replace, Upload & Lyrics Workflows](#extend-replace-upload--lyrics-workflows)
+
+## Visual Genre Showcase
+
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="#pop--mandopop"><img src="./assets/genres/pop.webp" alt="Pop & Mandopop" width="100%" /></a><br />
+      <strong><a href="#pop--mandopop">Pop & Mandopop</a></strong><br />
+      <sub>4 recipes · 76–118 BPM</sub><br />
+      <sub><a href="#pop--mandopop">Jump to prompts</a> · <a href="https://beatapi.io/lyria-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-lyria-4-prompts">Run on API</a></sub>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="#j-pop-k-pop--city-pop"><img src="./assets/genres/citypop.webp" alt="J-Pop, K-Pop & City Pop" width="100%" /></a><br />
+      <strong><a href="#j-pop-k-pop--city-pop">J-Pop, K-Pop & City Pop</a></strong><br />
+      <sub>4 recipes · 114–168 BPM</sub><br />
+      <sub><a href="#j-pop-k-pop--city-pop">Jump to prompts</a> · <a href="https://beatapi.io/lyria-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-lyria-4-prompts">Run on API</a></sub>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="#indie-folk--acoustic"><img src="./assets/genres/indie.webp" alt="Indie, Folk & Acoustic" width="100%" /></a><br />
+      <strong><a href="#indie-folk--acoustic">Indie, Folk & Acoustic</a></strong><br />
+      <sub>3 recipes · 70–92 BPM</sub><br />
+      <sub><a href="#indie-folk--acoustic">Jump to prompts</a> · <a href="https://beatapi.io/lyria-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-lyria-4-prompts">Run on API</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" valign="top">
+      <a href="#rb-soul--lo-fi"><img src="./assets/genres/lofi.webp" alt="R&B, Soul & Lo-Fi" width="100%" /></a><br />
+      <strong><a href="#rb-soul--lo-fi">R&B, Soul & Lo-Fi</a></strong><br />
+      <sub>4 recipes · 78–116 BPM</sub><br />
+      <sub><a href="#rb-soul--lo-fi">Jump to prompts</a> · <a href="https://beatapi.io/lyria-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-lyria-4-prompts">Run on API</a></sub>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="#electronic-synthwave--club"><img src="./assets/genres/electronic.webp" alt="Electronic, Synthwave & Club" width="100%" /></a><br />
+      <strong><a href="#electronic-synthwave--club">Electronic, Synthwave & Club</a></strong><br />
+      <sub>3 recipes · 102–124 BPM</sub><br />
+      <sub><a href="#electronic-synthwave--club">Jump to prompts</a> · <a href="https://beatapi.io/lyria-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-lyria-4-prompts">Run on API</a></sub>
+    </td>
+    <td width="33.3%" valign="top">
+      <a href="#rock-cinematic--game-ost"><img src="./assets/genres/ost.webp" alt="Rock, Cinematic & Game OST" width="100%" /></a><br />
+      <strong><a href="#rock-cinematic--game-ost">Rock, Cinematic & Game OST</a></strong><br />
+      <sub>3 recipes · 128–148 BPM</sub><br />
+      <sub><a href="#rock-cinematic--game-ost">Jump to prompts</a> · <a href="https://beatapi.io/lyria-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-lyria-4-prompts">Run on API</a></sub>
+    </td>
+  </tr>
+</table>
 
 ## Pop & Mandopop
 
@@ -1105,7 +1150,7 @@ Add a warm expressive female vocal over the whole uploaded instrumental with sub
   "step_1_upload": {
     "model": "lyria-4",
     "action": "upload",
-    "audio_url": "https://example.com/my-instrumental.mp3"
+    "audio_url": "<YOUR_PUBLIC_INSTRUMENTAL_HTTPS_URL>"
   },
   "step_2_extend": {
     "model": "lyria-4",
@@ -1170,7 +1215,7 @@ jq .api_payload prompts/mandopop-orange-coast-summer.json | curl https://api.bea
 - **Lyria 4 API:** https://beatapi.io/lyria-api
 - **Audio API Docs:** https://docs.beatapi.io/audio-api/lyria · https://docs.beatapi.io/audio-api
 - **Pricing & API Keys:** https://beatapi.io/pricing · https://beatapi.io/dashboard/apikeys
-- **Hosted MCP:** https://beatapi.io/mcp
+- **Quickstart Guide:** https://docs.beatapi.io/quick-guide
 - **Local MCP Server (`@beatapi/lyria-4-mcp`):** https://github.com/BeatAPI/lyria-4-mcp
 - **Python / Node / TypeScript / cURL Starter Kit:** https://github.com/BeatAPI/lyria-4-api
 - **n8n Node + Native HTTP Workflow:** https://github.com/BeatAPI/n8n-nodes-lyria-4

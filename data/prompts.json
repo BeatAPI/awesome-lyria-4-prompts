@@ -9,7 +9,13 @@
     "genre": "Mandopop / Summer Pop",
     "bpm": 106,
     "action": "generate",
-    "section_tags": ["[Verse 1]", "[Pre-Chorus]", "[Chorus]", "[Bridge]", "[Outro]"],
+    "section_tags": [
+      "[Verse 1]",
+      "[Pre-Chorus]",
+      "[Chorus]",
+      "[Bridge]",
+      "[Outro]"
+    ],
     "prompt": "Mandopop summer pop, bright female lead vocal with airy harmonies, crisp acoustic guitar strum, warm Rhodes electric piano, light tropical rimshot percussion, clean melodic bassline, sunlit coastal mix",
     "lyrics": "[Verse 1]\n冰镇橘子汽水冒着细碎的泡\n海风把白衬衫吹成帆船的角\n沿着海岸线骑车穿过傍晚的光\n你的笑声比潮汐更先靠岸\n[Pre-Chorus]\n云层染上淡淡的桃红\n耳机分你一半循环的梦\n[Chorus]\n就在橘子海岸停住夏天\n把心跳写进浪花的节拍里面\n不用追问明天风往哪边\n此刻阳光正好落在你眉间\n[Bridge]\n远处灯塔慢慢亮起微光\n沙砾还留着白天的滚烫\n[Outro]\n海浪退去又回来\n这个盛夏不会散场",
     "api_payload": {
@@ -32,7 +38,13 @@
     "genre": "Mandopop Ballad",
     "bpm": 76,
     "action": "generate",
-    "section_tags": ["[Verse 1]", "[Chorus]", "[Verse 2]", "[Bridge]", "[Final Chorus]"],
+    "section_tags": [
+      "[Verse 1]",
+      "[Chorus]",
+      "[Verse 2]",
+      "[Bridge]",
+      "[Final Chorus]"
+    ],
     "prompt": "Intimate Mandopop ballad, warm breathy female vocal, felt upright piano, fingerpicked acoustic guitar, subtle cello counter-melody entering on the second chorus, late-night urban melancholy",
     "lyrics": "[Verse 1]\n晚风顺着旧巷慢慢吹凉\n便利店的灯把影子拉得很长\n那句没说完的话藏在衣领\n路过橱窗才发现雨已经停\n[Chorus]\n如果时间能倒回那个夜晚\n我会把伞再往你那边倾一点\n就算城市总催着人往前走\n也想留一段歌陪你到天亮\n[Bridge]\n人来人往的站台换了季节\n只有那段旋律还留在耳边\n[Final Chorus]\n等清晨第一班车穿过街角\n我们各自走向温柔的破晓",
     "api_payload": {
@@ -55,7 +67,13 @@
     "genre": "Modern Synth-Pop",
     "bpm": 118,
     "action": "generate",
-    "section_tags": ["[Verse 1]", "[Pre-Chorus]", "[Chorus]", "[Bridge]", "[Chorus]"],
+    "section_tags": [
+      "[Verse 1]",
+      "[Pre-Chorus]",
+      "[Chorus]",
+      "[Bridge]",
+      "[Chorus]"
+    ],
     "prompt": "Modern chart synth-pop anthem, punchy analog Juno pads, tight sidechained sub bass, crisp snare claps, shimmering arpeggio synth, charismatic soaring female lead vocal with wide chorus backing stacks",
     "lyrics": "[Verse 1]\nSkyline blinking in amber and chrome\nKeys in my pocket, a mile from home\nStatic fades out when the bassline hits\nTurning the concrete into velvet lights\n[Pre-Chorus]\nCount down three, let the elevator rise\nWhole downtown glowing under midnight skies\n[Chorus]\nMeet me on the rooftop after twelve\nEvery neon heartbeat ringing like a bell\nHands up to the radio, don't look down\nWe own the night above this sleeping town\n[Bridge]\nDrop the drums, let the synth hold breath\nOne spark left in the silhouette\n[Chorus]\nMeet me on the rooftop after twelve\nWe own the night above this sleeping town",
     "api_payload": {
@@ -78,7 +96,13 @@
     "genre": "Latin Pop / Acoustic Reggaeton",
     "bpm": 98,
     "action": "generate",
-    "section_tags": ["[Verse 1]", "[Pre-Chorus]", "[Chorus]", "[Bridge]", "[Outro]"],
+    "section_tags": [
+      "[Verse 1]",
+      "[Pre-Chorus]",
+      "[Chorus]",
+      "[Bridge]",
+      "[Outro]"
+    ],
     "prompt": "Sunlit Latin pop with nylon-string Spanish guitar riffs, warm dembow percussion, smooth male tenor vocal with sunlit harmonies, brass stabs on the chorus, crisp summer coastal energy",
     "lyrics": "[Verse 1]\nCae el sol dorado sobre el malecón\nTu risa en la brisa cambia la estación\nBailan las palmeras con el mar azul\nTodo el horizonte brilla como tú\n[Pre-Chorus]\nSube el ritmo suave, quédate aquí\nQue la noche entera empieza por ti\n[Chorus]\nBaila conmigo bajo el cielo en fuego\nSin mirar relojes, sin decir hasta luego\nSuena la guitarra frente al mar abierto\nContigo este verano se volvió eterno\n[Bridge]\nPalmas en el aire, arena en los pies\nCantamos este coro una y otra vez\n[Outro]\nBajo el cielo en fuego, quédate hasta el amanecer",
     "api_payload": {
@@ -101,7 +125,13 @@
     "genre": "1980s Japanese City Pop",
     "bpm": 114,
     "action": "generate",
-    "section_tags": ["[Intro]", "[Verse 1]", "[Chorus]", "[Sax Solo]", "[Chorus]"],
+    "section_tags": [
+      "[Intro]",
+      "[Verse 1]",
+      "[Chorus]",
+      "[Sax Solo]",
+      "[Chorus]"
+    ],
     "prompt": "Authentic 1980s Japanese City Pop, slap electric bass, glassy DX7 electric piano, tight funk rhythm guitar, warm brass hits, silky smooth female Japanese vocal, analog tape sheen, nostalgic Tokyo bayshore drive",
     "lyrics": "[Verse 1]\n湾岸線のライトが流れていく\nカセットテープのB面が回る夜\n窓を開ければ潮風の匂い\n遠いネオンが海に溶けていく\n[Chorus]\n真夜中のハイウェイ 君とドライブ\nきらめく街を追い越して\n止まらないリズム 甘い予感\n朝までこのまま踊らせて\n[Sax Solo]\n[Chorus]\n真夜中のハイウェイ 君とドライブ\nきらめく街を追い越して",
     "api_payload": {
@@ -124,7 +154,13 @@
     "genre": "J-Pop / Anime Rock OP",
     "bpm": 168,
     "action": "generate",
-    "section_tags": ["[Verse 1]", "[Pre-Chorus]", "[Chorus]", "[Guitar Break]", "[Final Chorus]"],
+    "section_tags": [
+      "[Verse 1]",
+      "[Pre-Chorus]",
+      "[Chorus]",
+      "[Guitar Break]",
+      "[Final Chorus]"
+    ],
     "prompt": "High-energy J-Pop anime opening theme, bright driving distorted guitars, rapid double-time pop-rock drums, sparkling piano runs, uplifting string stabs, energetic youthful female Japanese vocal, triumphant chorus modulation",
     "lyrics": "[Verse 1]\n駆け出した朝のホームで\n見上げた空はまだ青すぎて\n胸の奥で鳴るベルの音\n知らない明日へ飛び乗るよ\n[Pre-Chorus]\n迷いさえ風に預けて\n今すぐドアを開け放つ\n[Chorus]\n星屑のレールを駆け抜けて\n光る未来へ手を伸ばそう\n何度転んでも立ち上がれる\n僕らの物語はここから始まる\n[Guitar Break]\n[Final Chorus]\n星屑のレールを駆け抜けて\n昨日を超えたその先へ",
     "api_payload": {
@@ -147,7 +183,13 @@
     "genre": "K-Pop / UK Garage Pop",
     "bpm": 132,
     "action": "generate",
-    "section_tags": ["[Verse 1]", "[Pre-Chorus]", "[Chorus]", "[Post-Chorus]", "[Bridge]"],
+    "section_tags": [
+      "[Verse 1]",
+      "[Pre-Chorus]",
+      "[Chorus]",
+      "[Post-Chorus]",
+      "[Bridge]"
+    ],
     "prompt": "Sleek modern K-Pop with crisp UK garage two-step drums, bouncy sub bass, glossy plucked synths, layered bright female group vocals switching smoothly between Korean and English hooks, clean polished pop mix",
     "lyrics": "[Verse 1]\n새벽 두 시 거울 속 반짝이는 빛\n심장 소리 맞춰서 step into the beat\n어제보다 선명해진 나의 silhouette\n망설이지 말고 지금 turn it up\n[Pre-Chorus]\n숨을 고르고 눈을 맞춘 순간\n온 세상이 우리 쪽으로 기울어\n[Chorus]\nFeel that neon pulse running through the night\n빛을 따라 달려가 higher than the sky\n멈추지 마 지금 이 리듬 속에서\nWe light up the city, shining so bright\n[Post-Chorus]\nDa-da-da, neon pulse, never slow it down\n[Bridge]\n잠시 멈춘 시간 속에 속삭여\nReady for the drop, here we go again",
     "api_payload": {
@@ -170,7 +212,12 @@
     "genre": "Shibuya-Kei / Bossa Pop",
     "bpm": 122,
     "action": "generate",
-    "section_tags": ["[Verse 1]", "[Chorus]", "[Flute Break]", "[Chorus]"],
+    "section_tags": [
+      "[Verse 1]",
+      "[Chorus]",
+      "[Flute Break]",
+      "[Chorus]"
+    ],
     "prompt": "Playful Shibuya-kei lounge pop, acoustic bossa nova guitar chords, brushed snare drums, upright bass walking line, playful jazz flute counter-melody, light whispery Japanese female vocal, sunny Sunday cafe vibe",
     "lyrics": "[Verse 1]\n日曜日のカフェテラス 甘いカプチーノ\nページをめくるたびに 揺れる木漏れ日\nレコードから流れる 古いボサノヴァ\n少しだけ背伸びして 街を眺めてる\n[Chorus]\nラララ 軽やかなステップで\nお気に入りの靴を鳴らそう\n何気ない午後がほら 映画みたいになる\n[Flute Break]\n[Chorus]\nラララ 軽やかなステップで\n風と一緒に歌い出そう",
     "api_payload": {
@@ -193,7 +240,13 @@
     "genre": "Indie Folk / Acoustic",
     "bpm": 92,
     "action": "generate",
-    "section_tags": ["[Verse 1]", "[Chorus]", "[Verse 2]", "[Bridge]", "[Outro]"],
+    "section_tags": [
+      "[Verse 1]",
+      "[Chorus]",
+      "[Verse 2]",
+      "[Bridge]",
+      "[Outro]"
+    ],
     "prompt": "Warm Pacific Northwest indie folk, fingerpicked steel-string acoustic guitar, subtle banjo texture, brushed snare, warm male-female vocal harmony duet, organic room ambience, golden morning mountain mist",
     "lyrics": "[Verse 1]\nCoffee steam rises over cedar planks\nCold river fog climbing up the banks\nBoots by the doorway, maps on the floor\nSunlight knocking on the cabin door\n[Chorus]\nMeet me where the pine ridge opens wide\nLeave the city noise on the other side\nEvery mile we walk feels light and true\nMorning tastes like evergreen and you\n[Verse 2]\nGravel road bending through the amber trees\nWildflower wind catching in our sleeves\n[Bridge]\nNo signal bars, just a steady sky\nWatch the hawks circle slow and high\n[Outro]\nPine ridge morning, stay a little while",
     "api_payload": {
@@ -216,7 +269,12 @@
     "genre": "Modern French Chanson",
     "bpm": 86,
     "action": "generate",
-    "section_tags": ["[Verse 1]", "[Chorus]", "[Accordion Interlude]", "[Chorus]"],
+    "section_tags": [
+      "[Verse 1]",
+      "[Chorus]",
+      "[Accordion Interlude]",
+      "[Chorus]"
+    ],
     "prompt": "Modern Parisian acoustic chanson, intimate breathy French female vocal, nylon guitar waltz picking, gentle accordion sustain, warm double bass, soft brushed snare, rainy evening boulevard atmosphere",
     "lyrics": "[Verse 1]\nLes lampadaires dansent sur les pavés mouillés\nUn café chaud brûle au bout de nos doigts\nParis respire sous un ciel argenté\nEt chaque goutte écrit ton prénom tout bas\n[Chorus]\nReste encore un peu sous la pluie sur la Seine\nLe temps s'endort quand nos mains se souviennent\nRien n'est plus doux que ce soir sans demain\nUn air d'accordéon au creux du chemin\n[Accordion Interlude]\n[Chorus]\nReste encore un peu sous la pluie sur la Seine\nParis s'illumine au rythme de nos pas",
     "api_payload": {
@@ -239,7 +297,9 @@
     "genre": "Neo-Classical / Minimalist Piano",
     "bpm": 70,
     "action": "generate",
-    "section_tags": ["[Instrumental]"],
+    "section_tags": [
+      "[Instrumental]"
+    ],
     "prompt": "Instrumental only, no vocals. Intimate Nordic neo-classical solo felt upright piano with close hammer and pedal mechanics, joined gradually by a warm muted string quartet, contemplative snowfall stillness, wide cinematic reverb",
     "lyrics": "",
     "api_payload": {
@@ -261,7 +321,13 @@
     "genre": "Neo-Soul / Alternative R&B",
     "bpm": 82,
     "action": "generate",
-    "section_tags": ["[Verse 1]", "[Chorus]", "[Verse 2]", "[Bridge]", "[Outro]"],
+    "section_tags": [
+      "[Verse 1]",
+      "[Chorus]",
+      "[Verse 2]",
+      "[Bridge]",
+      "[Outro]"
+    ],
     "prompt": "Lush late-night Neo-Soul and R&B, laid-back Dilla-inspired swung drums, warm Rhodes jazz 9th chords, deep round fingerstyle electric bass, silky falsetto male vocal with dreamy layered background harmonies",
     "lyrics": "[Verse 1]\nAmber vinyl spinning slow across the wooden floor\nRaindrops drawing silver lines against the balcony door\nYou pour the chamomile and hum a quiet chord\nEverything we rushed all week doesn't matter anymore\n[Chorus]\nStay in this velvet 2 AM glow\nNowhere to hurry, nowhere to go\nLet the bassline carry every unspoken word\nSoftest melody the midnight ever heard\n[Bridge]\nDim the lamp, let the Rhodes ring out\nNo static left, no room for doubt\n[Outro]\nVelvet 2 AM, breathe it in slow",
     "api_payload": {
@@ -284,7 +350,9 @@
     "genre": "Lo-Fi Hip-Hop / Jazzhop",
     "bpm": 78,
     "action": "generate",
-    "section_tags": ["[Instrumental]"],
+    "section_tags": [
+      "[Instrumental]"
+    ],
     "prompt": "Instrumental lo-fi jazzhop beat, no vocals, dusty vinyl crackle, mellow Rhodes electric piano seventh chords, muted jazz trumpet phrases, boom-bap dusty snare, warm sub bass, cozy rainy Tokyo bookshop study vibe",
     "lyrics": "",
     "api_payload": {
@@ -306,7 +374,12 @@
     "genre": "Korean R&B / Slow Jam",
     "bpm": 88,
     "action": "generate",
-    "section_tags": ["[Verse 1]", "[Pre-Chorus]", "[Chorus]", "[Outro]"],
+    "section_tags": [
+      "[Verse 1]",
+      "[Pre-Chorus]",
+      "[Chorus]",
+      "[Outro]"
+    ],
     "prompt": "Smooth Korean R&B slow jam, moody electric guitar reverb chords, crisp trap-influenced hi-hats, warm analog synth bass, soulful airy Korean male vocal with delicate falsetto ad-libs, Han River dawn mood",
     "lyrics": "[Verse 1]\n강변북로 위로 번지는 옅은 푸른빛\n라디오 볼륨을 낮추고 너를 떠올려\n식어가는 커피 향기 남은 조수석\n아직 끝나지 않은 어제의 대화들\n[Pre-Chorus]\n창문을 조금 열면 차가운 새벽 공기\n조용히 네 이름을 불러봐\n[Chorus]\n서울의 새벽을 함께 달려줘\n불빛이 사라질 때까지 곁에 있어줘\n말없이 이어지는 우리만의 멜로디\n이 밤이 천천히 흘러가도록\n[Outro]\n강물 위로 스며드는 새벽빛처럼",
     "api_payload": {
@@ -329,7 +402,12 @@
     "genre": "Vintage 1960s Soul / Motown",
     "bpm": 116,
     "action": "generate",
-    "section_tags": ["[Verse 1]", "[Chorus]", "[Horn Break]", "[Chorus]"],
+    "section_tags": [
+      "[Verse 1]",
+      "[Chorus]",
+      "[Horn Break]",
+      "[Chorus]"
+    ],
     "prompt": "Authentic 1960s Motown soul band, tambourine and tight live pocket drums, melodic flatwound electric bass, punchy horn section stabs, warm Hammond organ, powerhouse female soul vocal with call-and-response backing choir",
     "lyrics": "[Verse 1]\nWalking down Golden Street with the sun on my face\nEvery step keeping time with the band in this place\nNeighbors waving from the porch while the brass starts to blow\nGot a joy in my pocket that I gotta let show\n[Chorus]\nOh, keep the music rolling all day long\nLift your hands up high and sing along\nWhen the horns come in and the bassline climbs\nEvery heavy cloud leaves the sky behind\n[Horn Break]\n[Chorus]\nOh, keep the music rolling all day long\nLift your hands up high and sing along",
     "api_payload": {
@@ -352,7 +430,13 @@
     "genre": "1980s Outrun Synthwave",
     "bpm": 115,
     "action": "generate",
-    "section_tags": ["[Intro]", "[Verse 1]", "[Chorus]", "[Synth Solo]", "[Outro]"],
+    "section_tags": [
+      "[Intro]",
+      "[Verse 1]",
+      "[Chorus]",
+      "[Synth Solo]",
+      "[Outro]"
+    ],
     "prompt": "Retro 1980s Outrun synthwave, gated reverb LinnDrum snare, rolling 16th-note analog sawtooth bassline, lush Prophet-5 brass pads, soaring nostalgic male vocal with chorus effect, neon highway night aesthetics",
     "lyrics": "[Verse 1]\nDashboard glowing magenta at eighty-five\nRain on the windshield keeping the night alive\nExit signs blur into streaks of electric blue\nChasing the horizon back to you\n[Chorus]\nDrive across the neon overpass tonight\nHeadlights cutting through the violet light\nAnalog heartbeat never fades away\nWe outrun the dawn until another day\n[Synth Solo]\n[Outro]\nNeon overpass, fading into magenta skies",
     "api_payload": {
@@ -375,7 +459,13 @@
     "genre": "Melodic Deep House",
     "bpm": 124,
     "action": "generate",
-    "section_tags": ["[Verse 1]", "[Build]", "[Drop / Chorus]", "[Breakdown]", "[Final Drop]"],
+    "section_tags": [
+      "[Verse 1]",
+      "[Build]",
+      "[Drop / Chorus]",
+      "[Breakdown]",
+      "[Final Drop]"
+    ],
     "prompt": "Warm Balearic melodic deep house, four-on-the-floor punchy kick, hypnotic marimba pluck arpeggio, warm analog sub bass, airy ethereal female vocal chops and toplines, sunset beach club atmosphere, clean club master",
     "lyrics": "[Verse 1]\nGolden salt air drifting over the terrace\nShadows stretching slow across the water\n[Build]\nHold the moment, feel the pulse begin to climb\n[Drop / Chorus]\nStay in the sunset light, let the rhythm breathe\nFloating on the tide with the bass underneath\n[Breakdown]\nJust the warm chords and the ocean sky\n[Final Drop]\nStay in the sunset light, let the rhythm breathe",
     "api_payload": {
@@ -398,7 +488,9 @@
     "genre": "Cyberpunk / Industrial Midtempo",
     "bpm": 102,
     "action": "generate",
-    "section_tags": ["[Instrumental]"],
+    "section_tags": [
+      "[Instrumental]"
+    ],
     "prompt": "Instrumental cyberpunk dark electro, no vocals, heavy distorted Reese bass, stomping industrial midtempo drums, metallic percussion hits, ominous modular synth arpeggios, gritty futuristic sci-fi trailer energy",
     "lyrics": "",
     "api_payload": {
@@ -420,7 +512,9 @@
     "genre": "Epic Orchestral / Game OST",
     "bpm": 144,
     "action": "generate",
-    "section_tags": ["[Instrumental]"],
+    "section_tags": [
+      "[Instrumental]"
+    ],
     "prompt": "Instrumental epic fantasy RPG boss battle soundtrack, no solo lyrics, thunderous taiko and orchestral timpani, urgent ostinato cello and violin strings, heroic French horns, dramatic wordless Latin-style choir swells, wide concert hall acoustics",
     "lyrics": "",
     "api_payload": {
@@ -442,7 +536,13 @@
     "genre": "Guofeng Rock / Wuxia Metal",
     "bpm": 148,
     "action": "generate",
-    "section_tags": ["[Intro]", "[Verse 1]", "[Chorus]", "[Guzheng & Guitar Duel]", "[Final Chorus]"],
+    "section_tags": [
+      "[Intro]",
+      "[Verse 1]",
+      "[Chorus]",
+      "[Guzheng & Guitar Duel]",
+      "[Final Chorus]"
+    ],
     "prompt": "Epic Chinese Guofeng rock anthem, rapid virtuosic guzheng and pipa plucks fused with crunchy modern electric guitar riffs, thunderous Chinese war drums, soaring dizi bamboo flute, powerful dramatic male Mandarin rock vocal",
     "lyrics": "[Verse 1]\n风卷残云立于孤峰之巅\n长剑出鞘映照满天赤焰\n江湖万里何曾畏惧风雪\n一声长啸震碎沉沉长夜\n[Chorus]\n破浪乘风 燃尽千山霜雪\n少年热血 敢与天地争锋\n鼓声如雷 唤醒沉睡长空\n一曲肝胆 照亮万里苍穹\n[Guzheng & Guitar Duel]\n[Final Chorus]\n破浪乘风 燃尽千山霜雪\n剑指星河 不负此生峥嵘",
     "api_payload": {
@@ -465,7 +565,12 @@
     "genre": "90s Shoegaze / Dream Pop",
     "bpm": 128,
     "action": "generate",
-    "section_tags": ["[Verse 1]", "[Chorus]", "[Wall of Sound Bridge]", "[Outro]"],
+    "section_tags": [
+      "[Verse 1]",
+      "[Chorus]",
+      "[Wall of Sound Bridge]",
+      "[Outro]"
+    ],
     "prompt": "1990s British shoegaze and dream pop, lush wall of reverse-reverb fuzzy Jazzmaster guitars, driving steady live drums, melodic fuzz bass, ethereal half-buried dreamy female vocal floating inside the guitar haze",
     "lyrics": "[Verse 1]\nFeedback blooming like lavender smoke\nTrain windows blurring every word you spoke\nStatic humming softly through the afternoon\nSpinning silver circles underneath the moon\n[Chorus]\nFall into the violet static haze\nLose the sharp edges of ordinary days\nLouder than the thunder, softer than the rain\nLet the wall of guitars wash away the gray\n[Wall of Sound Bridge]\n[Outro]\nFloating in the haze, fading into white noise",
     "api_payload": {
@@ -488,7 +593,9 @@
     "genre": "Lyria 4 Exclusive Cover",
     "bpm": null,
     "action": "cover",
-    "section_tags": ["[Cover Action]"],
+    "section_tags": [
+      "[Cover Action]"
+    ],
     "prompt": "Translate the lyrics into Spanish while keeping the same melody, tempo, and warm intimate vocal delivery",
     "lyrics": "",
     "api_payload": {
@@ -510,7 +617,9 @@
     "genre": "City Pop Cover",
     "bpm": null,
     "action": "cover",
-    "section_tags": ["[Cover Action]"],
+    "section_tags": [
+      "[Cover Action]"
+    ],
     "prompt": "Translate the lyrics into natural Japanese and remake the arrangement as 1980s Tokyo City Pop with slap bass, DX7 electric piano, and crisp funk guitar while keeping the core hook melody",
     "lyrics": "",
     "api_payload": {
@@ -532,7 +641,9 @@
     "genre": "R&B Style Cover",
     "bpm": null,
     "action": "cover",
-    "section_tags": ["[Cover Action]"],
+    "section_tags": [
+      "[Cover Action]"
+    ],
     "prompt": "Change this track to smooth late-night R&B with warm Rhodes chords, deep sub bass, swung hi-hats, and soulful layered vocal harmonies",
     "lyrics": "",
     "api_payload": {
@@ -554,7 +665,9 @@
     "genre": "Synthwave Cover",
     "bpm": null,
     "action": "cover",
-    "section_tags": ["[Cover Action]"],
+    "section_tags": [
+      "[Cover Action]"
+    ],
     "prompt": "Reimagine this song as 1980s analog synthwave with gated reverb drums, pulsing sawtooth bass, shimmering Juno pads, and nostalgic arena synth leads while preserving the vocal melody",
     "lyrics": "",
     "api_payload": {
@@ -576,7 +689,9 @@
     "genre": "Extend Action ($0.08)",
     "bpm": null,
     "action": "extend",
-    "section_tags": ["[Extend from 60s]"],
+    "section_tags": [
+      "[Extend from 60s]"
+    ],
     "prompt": "Drop into an intimate solo piano break for 8 bars, build with swelling strings, then launch into the final chorus one step higher with soaring backing harmonies and a clean fade-out",
     "lyrics": "",
     "api_payload": {
@@ -599,7 +714,9 @@
     "genre": "Replace Section Action ($0.08)",
     "bpm": null,
     "action": "replace_section",
-    "section_tags": ["[Replace 10s–20s]"],
+    "section_tags": [
+      "[Replace 10s–20s]"
+    ],
     "prompt": "Strip out drums and synths in this window; keep only intimate fingerpicked acoustic guitar and close breathy lead vocal",
     "lyrics": "",
     "api_payload": {
@@ -622,14 +739,17 @@
     "genre": "Upload + Extend Pipeline ($0.09 total)",
     "bpm": null,
     "action": "upload+extend",
-    "section_tags": ["[Step 1: upload]", "[Step 2: extend]"],
+    "section_tags": [
+      "[Step 1: upload]",
+      "[Step 2: extend]"
+    ],
     "prompt": "Add a warm expressive female vocal over the whole uploaded instrumental with subtle harmonies lifting on the chorus",
     "lyrics": "",
     "api_payload": {
       "step_1_upload": {
         "model": "lyria-4",
         "action": "upload",
-        "audio_url": "https://example.com/my-instrumental.mp3"
+        "audio_url": "<YOUR_PUBLIC_INSTRUMENTAL_HTTPS_URL>"
       },
       "step_2_extend": {
         "model": "lyria-4",

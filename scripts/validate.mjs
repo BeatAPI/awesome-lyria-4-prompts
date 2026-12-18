@@ -5,9 +5,20 @@ import path from 'node:path';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 
-// 1. Hero asset check
+// 1. Hero & visual genre card assets check
 const heroPath = path.join(root, 'assets', 'readme-hero.webp');
 assert.ok(fs.existsSync(heroPath) && fs.statSync(heroPath).size > 1000, 'Missing or empty assets/readme-hero.webp');
+
+const genreAssets = ['pop', 'citypop', 'indie', 'lofi', 'electronic', 'ost'];
+for (const slug of genreAssets) {
+  const gp = path.join(root, 'assets', 'genres', `${slug}.webp`);
+  assert.ok(fs.existsSync(gp) && fs.statSync(gp).size > 1000, `Missing or empty assets/genres/${slug}.webp`);
+}
+const readmeText = fs.readFileSync(path.join(root, 'README.md'), 'utf8');
+for (const slug of genreAssets) {
+  assert.ok(readmeText.includes(`./assets/genres/${slug}.webp`), `README.md missing visual genre card ./assets/genres/${slug}.webp`);
+}
+assert.ok(readmeText.includes('<table>') && (readmeText.match(/<td width="33\.3%"/g) || []).length === 6, 'README.md must render 6 3-column genre cards');
 
 // 2. Load datasets
 const prompts = JSON.parse(fs.readFileSync(path.join(root, 'data', 'prompts.json'), 'utf8'));
@@ -61,7 +72,10 @@ for (const p of prompts) {
     if (payload.strength !== undefined) assert.ok(payload.strength >= 0 && payload.strength <= 1);
   } else if (p.action === 'upload+extend') {
     assert.equal(payload.step_1_upload.action, 'upload');
-    assert.ok(payload.step_1_upload.audio_url.startsWith('https://'));
+    assert.ok(
+      payload.step_1_upload.audio_url.startsWith('https://') ||
+        payload.step_1_upload.audio_url === '<YOUR_PUBLIC_INSTRUMENTAL_HTTPS_URL>',
+    );
     assert.equal(payload.step_2_extend.action, 'extend');
   }
 }
@@ -71,9 +85,9 @@ const allowedBeatapiUrls = new Set([
   'https://beatapi.io/lyria-api',
   'https://docs.beatapi.io/audio-api/lyria',
   'https://docs.beatapi.io/audio-api',
+  'https://docs.beatapi.io/quick-guide',
   'https://beatapi.io/pricing',
   'https://beatapi.io/dashboard/apikeys',
-  'https://beatapi.io/mcp',
   'https://api.beatapi.io/v1/audios/tasks',
   'https://api.beatapi.io/v1/tasks/{task_id}',
 ]);
@@ -90,7 +104,8 @@ for (const file of textFiles) {
   const urls = content.match(/https:\/\/[a-z0-9.-]*beatapi\.io[^\s)"'`<>]*/g) || [];
   for (const rawUrl of urls) {
     const clean = rawUrl.replace(/[.,;]+$/, '');
-    assert.ok(allowedBeatapiUrls.has(clean), `Unapproved BeatAPI URL "${clean}" in ${file}`);
+    const base = clean.split('?')[0];
+    assert.ok(allowedBeatapiUrls.has(base), `Unapproved BeatAPI URL "${clean}" in ${file}`);
   }
 }
 

@@ -91,9 +91,21 @@ const anchorId = (label) =>
 
 const categoryAnchors = categories.map((c) => `[${c.label}](#${anchorId(c.label)})`).join(' · ');
 
+const utm = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-lyria-4-prompts';
+const lyriaApiUtm = `https://beatapi.io/lyria-api?${utm}`;
+
+const genreCards = [
+  { slug: 'pop-mandopop', img: './assets/genres/pop.webp', alt: 'Pop & Mandopop' },
+  { slug: 'jpop-kpop-citypop', img: './assets/genres/citypop.webp', alt: 'J-Pop, K-Pop & City Pop' },
+  { slug: 'indie-folk-acoustic', img: './assets/genres/indie.webp', alt: 'Indie, Folk & Acoustic' },
+  { slug: 'rnb-soul-lofi', img: './assets/genres/lofi.webp', alt: 'R&B, Soul & Lo-Fi' },
+  { slug: 'electronic-synthwave-club', img: './assets/genres/electronic.webp', alt: 'Electronic, Synthwave & Club' },
+  { slug: 'rock-cinematic-ost', img: './assets/genres/ost.webp', alt: 'Rock, Cinematic & Game OST' },
+];
+
 const lines = [];
 lines.push('<p align="center">');
-lines.push('  <a href="https://beatapi.io/lyria-api">');
+lines.push(`  <a href="${lyriaApiUtm}">`);
 lines.push('    <img src="./assets/readme-hero.webp" alt="Lyria 4 Prompts Gallery by BeatAPI" width="100%" />');
 lines.push('  </a>');
 lines.push('</p>');
@@ -101,14 +113,35 @@ lines.push('');
 lines.push('# Awesome Lyria 4 Prompts');
 lines.push('');
 lines.push(
-  'Curated **Lyria 4 API** song prompts, multilingual lyric blueprints, genre-switching covers, and studio workflows ready to run on [BeatAPI Audio API](https://beatapi.io/lyria-api). Every recipe includes genre, BPM, section tags, copy-ready `prompt` + `lyrics`, and a contract-validated JSON payload (`data/prompts.json`, `data/prompts.csv`, `data/prompts.jsonl`).',
+  `Curated **Lyria 4 API** song prompts, multilingual lyric blueprints, genre-switching covers, and studio workflows ready to run on [BeatAPI Audio API](${lyriaApiUtm}). Every recipe includes genre, BPM, section tags, copy-ready \`prompt\` + \`lyrics\`, and a contract-validated JSON payload (\`data/prompts.json\`, \`data/prompts.csv\`, \`data/prompts.jsonl\`).`,
 );
 lines.push('');
 lines.push(
-  '**[Lyria 4 API](https://beatapi.io/lyria-api)** · **[API Docs](https://docs.beatapi.io/audio-api/lyria)** · **[Pricing](https://beatapi.io/pricing)** · **[API Client](https://github.com/BeatAPI/lyria-4-api)** · **[MCP Server](https://github.com/BeatAPI/lyria-4-mcp)** · **[n8n Node](https://github.com/BeatAPI/n8n-nodes-lyria-4)**',
+  `**[Lyria 4 API](${lyriaApiUtm})** · **[API Docs](https://docs.beatapi.io/audio-api/lyria)** · **[Pricing](https://beatapi.io/pricing?${utm})** · **[API Client](https://github.com/BeatAPI/lyria-4-api)** · **[MCP Server](https://github.com/BeatAPI/lyria-4-mcp)** · **[n8n Node](https://github.com/BeatAPI/n8n-nodes-lyria-4)**`,
 );
 lines.push('');
 lines.push(`**Categories:** ${categoryAnchors}`);
+lines.push('');
+lines.push('## Visual Genre Showcase');
+lines.push('');
+lines.push('<table>');
+for (let r = 0; r < genreCards.length; r += 3) {
+  lines.push('  <tr>');
+  for (const card of genreCards.slice(r, r + 3)) {
+    const cat = byCategory.get(card.slug);
+    const anchor = anchorId(cat.label);
+    const bpms = cat.items.map((x) => x.bpm).filter((x) => typeof x === 'number');
+    const bpmText = bpms.length ? `${Math.min(...bpms)}–${Math.max(...bpms)} BPM` : 'Multi-tempo';
+    lines.push('    <td width="33.3%" valign="top">');
+    lines.push(`      <a href="#${anchor}"><img src="${card.img}" alt="${card.alt}" width="100%" /></a><br />`);
+    lines.push(`      <strong><a href="#${anchor}">${cat.label}</a></strong><br />`);
+    lines.push(`      <sub>${cat.items.length} recipes · ${bpmText}</sub><br />`);
+    lines.push(`      <sub><a href="#${anchor}">Jump to prompts</a> · <a href="${lyriaApiUtm}">Run on API</a></sub>`);
+    lines.push('    </td>');
+  }
+  lines.push('  </tr>');
+}
+lines.push('</table>');
 lines.push('');
 
 let index = 1;
@@ -221,7 +254,7 @@ lines.push('');
 lines.push('- **Lyria 4 API:** https://beatapi.io/lyria-api');
 lines.push('- **Audio API Docs:** https://docs.beatapi.io/audio-api/lyria · https://docs.beatapi.io/audio-api');
 lines.push('- **Pricing & API Keys:** https://beatapi.io/pricing · https://beatapi.io/dashboard/apikeys');
-lines.push('- **Hosted MCP:** https://beatapi.io/mcp');
+lines.push('- **Quickstart Guide:** https://docs.beatapi.io/quick-guide');
 lines.push('- **Local MCP Server (`@beatapi/lyria-4-mcp`):** https://github.com/BeatAPI/lyria-4-mcp');
 lines.push('- **Python / Node / TypeScript / cURL Starter Kit:** https://github.com/BeatAPI/lyria-4-api');
 lines.push('- **n8n Node + Native HTTP Workflow:** https://github.com/BeatAPI/n8n-nodes-lyria-4');
