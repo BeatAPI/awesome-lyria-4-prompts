@@ -83,9 +83,9 @@ for (const p of prompts) {
 // 4. URL whitelist check across repo files
 const allowedBeatapiUrls = new Set([
   'https://beatapi.io/lyria-api',
-  'https://docs.beatapi.io/audio-api/lyria',
-  'https://docs.beatapi.io/audio-api',
-  'https://docs.beatapi.io/quick-guide',
+  'https://beatapi.io/docs/audio-api/lyria',
+  'https://beatapi.io/docs/audio-api',
+  'https://beatapi.io/docs/quick-guide',
   'https://beatapi.io/pricing',
   'https://beatapi.io/dashboard/apikeys',
   'https://api.beatapi.io/v1/audios/tasks',

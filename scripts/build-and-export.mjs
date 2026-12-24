@@ -117,7 +117,7 @@ lines.push(
 );
 lines.push('');
 lines.push(
-  `**[Lyria 4 API](${lyriaApiUtm})** · **[API Docs](https://docs.beatapi.io/audio-api/lyria)** · **[Pricing](https://beatapi.io/pricing?${utm})** · **[API Client](https://github.com/BeatAPI/lyria-4-api)** · **[MCP Server](https://github.com/BeatAPI/lyria-4-mcp)** · **[n8n Node](https://github.com/BeatAPI/n8n-nodes-lyria-4)**`,
+  `**[Lyria 4 API](${lyriaApiUtm})** · **[API Docs](https://beatapi.io/docs/audio-api/lyria)** · **[Pricing](https://beatapi.io/pricing?${utm})** · **[API Client](https://github.com/BeatAPI/lyria-4-api)** · **[MCP Server](https://github.com/BeatAPI/lyria-4-mcp)** · **[n8n Node](https://github.com/BeatAPI/n8n-nodes-lyria-4)**`,
 );
 lines.push('');
 lines.push(`**Categories:** ${categoryAnchors}`);
@@ -252,9 +252,9 @@ lines.push('');
 lines.push('### Official Ecosystem & Links');
 lines.push('');
 lines.push('- **Lyria 4 API:** https://beatapi.io/lyria-api');
-lines.push('- **Audio API Docs:** https://docs.beatapi.io/audio-api/lyria · https://docs.beatapi.io/audio-api');
+lines.push('- **Audio API Docs:** https://beatapi.io/docs/audio-api/lyria · https://beatapi.io/docs/audio-api');
 lines.push('- **Pricing & API Keys:** https://beatapi.io/pricing · https://beatapi.io/dashboard/apikeys');
-lines.push('- **Quickstart Guide:** https://docs.beatapi.io/quick-guide');
+lines.push('- **Quickstart Guide:** https://beatapi.io/docs/quick-guide');
 lines.push('- **Local MCP Server (`@beatapi/lyria-4-mcp`):** https://github.com/BeatAPI/lyria-4-mcp');
 lines.push('- **Python / Node / TypeScript / cURL Starter Kit:** https://github.com/BeatAPI/lyria-4-api');
 lines.push('- **n8n Node + Native HTTP Workflow:** https://github.com/BeatAPI/n8n-nodes-lyria-4');
