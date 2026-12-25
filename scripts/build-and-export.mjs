@@ -91,7 +91,7 @@ const anchorId = (label) =>
 
 const categoryAnchors = categories.map((c) => `[${c.label}](#${anchorId(c.label)})`).join(' · ');
 
-const utm = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-lyria-4-prompts';
+const utm = 'utm_source=github&utm_medium=referral&utm_campaign=awesome-lyria-4-prompts';
 const lyriaApiUtm = `https://beatapi.io/lyria-api?${utm}`;
 
 const genreCards = [
